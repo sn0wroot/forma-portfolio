@@ -4,51 +4,6 @@
     format("woff2");
   font-display: swap;
 }
-@property --bgA {
-  syntax: "<color>";
-  inherits: true;
-  initial-value: #d98c68;
-}
-@property --bgB {
-  syntax: "<color>";
-  inherits: true;
-  initial-value: #f6d7c2;
-}
-@property --deep {
-  syntax: "<color>";
-  inherits: true;
-  initial-value: #a9573e;
-}
-@property --glow {
-  syntax: "<color>";
-  inherits: true;
-  initial-value: #fff0e4;
-}
-@property --ink {
-  syntax: "<color>";
-  inherits: true;
-  initial-value: #2c1711;
-}
-@property --sub {
-  syntax: "<color>";
-  inherits: true;
-  initial-value: #704638;
-}
-@property --accent {
-  syntax: "<color>";
-  inherits: true;
-  initial-value: #542719;
-}
-@property --gold {
-  syntax: "<color>";
-  inherits: true;
-  initial-value: #f6b66f;
-}
-@property --shadow {
-  syntax: "<color>";
-  inherits: true;
-  initial-value: #552819;
-}
 :root {
   --u: min(100vw / 1440, 100vh / 900);
   --bgA: #d98c68;
@@ -59,17 +14,6 @@
   --sub: #704638;
   --accent: #542719;
   --gold: #f6b66f;
-  --shadow: #552819;
-  transition:
-    --bgA 1s,
-    --bgB 1s,
-    --deep 1s,
-    --glow 1s,
-    --ink 1s,
-    --sub 1s,
-    --accent 1s,
-    --gold 1s,
-    --shadow 1s;
 }
 * {
   box-sizing: border-box;
@@ -215,7 +159,7 @@ a {
   position: absolute;
   left: 50%;
   top: 39%;
-  transform: translate(-50%, -50%);
+  transform: translate(calc(-50% + var(--cursor-shift, 0px)), -50%);
   font-size: clamp(90px, 14.2vw, 205px);
   font-weight: 900;
   letter-spacing: -0.085em;
@@ -241,11 +185,6 @@ a {
   width: 88%;
   height: 83%;
   position: relative;
-  transform: rotate(-5deg);
-  filter: drop-shadow(
-    0 28px 24px color-mix(in srgb, var(--shadow) 25%, transparent)
-  );
-  transition: transform 0.8s cubic-bezier(0.2, 1, 0.3, 1);
 }
 .browser {
   position: absolute;
@@ -493,19 +432,20 @@ a {
   left: 13%;
   bottom: 4%;
   border-radius: 50%;
-  background: color-mix(in srgb, var(--accent) 28%, transparent);
-  filter: blur(42px);
+  background: radial-gradient(
+    ellipse,
+    color-mix(in srgb, var(--accent) 28%, transparent),
+    transparent 70%
+  );
   transform: rotate(-8deg);
   opacity: 0.55;
-  transition: background 1s;
 }
 .mock {
   transform: perspective(1100px) rotateY(var(--tiltY, 0deg))
     rotateX(var(--tiltX, 0deg)) rotate(-5deg) translateZ(0);
-  will-change: transform;
   cursor: pointer;
   transition:
-    transform 0.8s cubic-bezier(0.2, 1, 0.3, 1),
+    transform 0.25s ease-out,
     scale 0.25s ease;
 }
 .mock.project.active:hover {
@@ -545,16 +485,15 @@ a {
 }
 .action {
   border: 1px solid #ffffffb0;
-  backdrop-filter: blur(10px);
 }
 .action .key {
   flex: none;
 }
 .info h2 {
-  transition: letter-spacing 0.35s;
+  transition: transform 0.25s ease;
 }
 .info h2:hover {
-  letter-spacing: -0.075em;
+  transform: translateY(-2px);
 }
 .description {
   max-width: 290px;
@@ -836,7 +775,6 @@ a {
   width: 100%;
   height: 100%;
   transform: none;
-  filter: none;
   cursor: default;
 }
 .stage[data-slide="services"] .mock.project.active:hover {

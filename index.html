@@ -645,7 +645,6 @@
             "#69634f",
             "#38372b",
             "#c8b98d",
-            "#4b4839",
           ],
         },
         {
@@ -683,7 +682,6 @@
             "#b9c0c2",
             "#24282b",
             "#c9b88c",
-            "#171b1e",
           ],
         },
         {
@@ -721,7 +719,6 @@
             "#aebed6",
             "#1a2942",
             "#9bc7ff",
-            "#0f1c32",
           ],
         },
         {
@@ -759,7 +756,6 @@
             "#46627c",
             "#203c55",
             "#b7d5ed",
-            "#203c55",
           ],
         },
         {
@@ -799,7 +795,6 @@
             "#bda79e",
             "#d98c68",
             "#f6b66f",
-            "#1a100d",
           ],
         },
         {
@@ -839,7 +834,6 @@
             "#765e51",
             "#a9573e",
             "#d98c68",
-            "#604433",
           ],
         },
       ];
@@ -939,7 +933,6 @@
         document.documentElement.style.setProperty("--sub", p.theme[5]);
         document.documentElement.style.setProperty("--accent", p.theme[6]);
         document.documentElement.style.setProperty("--gold", p.theme[7]);
-        document.documentElement.style.setProperty("--shadow", p.theme[8]);
         $("#count").textContent = String(n + 1).padStart(2, "0");
         renderProjectCopy(n);
         document
@@ -1019,27 +1012,48 @@
       const motionOK = !window.matchMedia("(prefers-reduced-motion: reduce)")
         .matches;
       if (motionOK && window.matchMedia("(pointer:fine)").matches) {
-        const mockEls = [...document.querySelectorAll(".mock")];
+        let pointerFrame = 0;
+        let pointerX = 0;
+        let pointerY = 0;
         window.addEventListener(
           "pointermove",
           (e) => {
-            const x = e.clientX / window.innerWidth - 0.5;
-            const y = e.clientY / window.innerHeight - 0.5;
-            const active = document.querySelector(".project.active");
-            if (active) {
-              active.style.setProperty("--tiltY", (x * 5).toFixed(2) + "deg");
-              active.style.setProperty("--tiltX", (-y * 4).toFixed(2) + "deg");
-            }
-            $("#giant").style.marginLeft = (x * 10).toFixed(1) + "px";
+            pointerX = e.clientX / window.innerWidth - 0.5;
+            pointerY = e.clientY / window.innerHeight - 0.5;
+            if (pointerFrame) return;
+
+            pointerFrame = requestAnimationFrame(() => {
+              pointerFrame = 0;
+              const active = document.querySelector(".project.active");
+              if (active) {
+                active.style.setProperty(
+                  "--tiltY",
+                  (pointerX * 5).toFixed(2) + "deg",
+                );
+                active.style.setProperty(
+                  "--tiltX",
+                  (-pointerY * 4).toFixed(2) + "deg",
+                );
+              }
+              $("#giant").style.setProperty(
+                "--cursor-shift",
+                (pointerX * 10).toFixed(1) + "px",
+              );
+            });
           },
           { passive: true },
         );
         $("#stage").addEventListener("pointerleave", () => {
-          document.querySelectorAll(".mock").forEach((el) => {
-            el.style.setProperty("--tiltY", "0deg");
-            el.style.setProperty("--tiltX", "0deg");
-          });
-          $("#giant").style.marginLeft = "0";
+          if (pointerFrame) {
+            cancelAnimationFrame(pointerFrame);
+            pointerFrame = 0;
+          }
+          const active = document.querySelector(".project.active");
+          if (active) {
+            active.style.setProperty("--tiltY", "0deg");
+            active.style.setProperty("--tiltX", "0deg");
+          }
+          $("#giant").style.setProperty("--cursor-shift", "0px");
         });
       }
     </script>
