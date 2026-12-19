@@ -158,6 +158,44 @@ a {
   text-align: right;
   z-index: 5;
 }
+.language-switch {
+  display: inline-flex;
+  gap: 2px;
+  margin-bottom: 8px;
+  padding: 3px;
+  border: 1px solid rgba(0, 0, 0, 0.16);
+  border-radius: 999px;
+}
+.language-option {
+  min-width: 34px;
+  padding: 5px 8px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--sub);
+  cursor: pointer;
+  font: inherit;
+  font-size: 10px;
+  font-weight: 800;
+  transition:
+    background 180ms ease,
+    color 180ms ease;
+}
+.language-option:hover,
+.language-option.active {
+  background: var(--accent);
+  color: var(--glow);
+}
+.language-option:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+.topright-copy {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+}
 .eyebrow {
   font-size: 11px;
   font-weight: 800;
@@ -600,9 +638,24 @@ a {
     order: 0;
   }
   .topright {
-    position: absolute;
-    right: 20px;
-    top: 25px;
+    position: relative;
+    inset: auto;
+    order: 1;
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    text-align: left;
+  }
+  .language-switch {
+    margin-bottom: 0;
+  }
+  .language-option {
+    min-width: 30px;
+    padding: 4px 6px;
+  }
+  .eyebrow {
+    font-size: 9px;
   }
   .counter {
     font-size: 22px;
@@ -843,6 +896,9 @@ a {
 .services-heading h2 span {
   color: var(--offer-accent);
 }
+.services-heading h2 .services-heading-start {
+  color: var(--offer-ink);
+}
 .services-heading > p {
   max-width: 270px;
   margin: 0 0 2px;
@@ -1007,6 +1063,9 @@ a {
 }
 .process-heading h2 span {
   color: var(--process-accent);
+}
+.process-heading h2 .process-heading-start {
+  color: var(--process-ink);
 }
 .process-heading p {
   max-width: 300px;

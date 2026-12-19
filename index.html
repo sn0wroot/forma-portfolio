@@ -6,47 +6,84 @@
     <meta name="theme-color" content="#d98c68" />
     <meta
       name="description"
-      content="SN0WROOT — personal portfolio. Websites, digital products and automation."
+      content="SN0WROOT — личное портфолио. Сайты, цифровые решения, дизайн и автоматизация."
     />
-    <meta property="og:title" content="SN0WROOT — Personal Portfolio" />
+    <meta property="og:title" content="DZEN — Портфолио SN0WROOT" />
     <meta
       property="og:description"
-      content="Selected digital projects: web design, development and automation."
+      content="Избранные проекты: веб-дизайн, разработка и автоматизация."
     />
     <meta property="og:type" content="website" />
-    <title>DZEN — SN0WROOT Portfolio</title>
+    <title>DZEN — Портфолио SN0WROOT</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <main class="stage" id="stage">
       <header class="top">
         <div class="mark">S</div>
-        <div class="brand">SN0WROOT<small>PERSONAL PORTFOLIO</small></div>
+        <div class="brand">
+          SN0WROOT<small data-i18n="brandSubtitle">ЛИЧНОЕ ПОРТФОЛИО</small>
+        </div>
       </header>
       <div class="topright">
-        <div class="eyebrow" id="sectionLabel">SELECTED WORKS</div>
-        <div class="counter">
-          <span id="count">01</span
-          ><span> / <span id="totalCount">06</span></span>
+        <div
+          class="language-switch"
+          id="languageSwitch"
+          role="group"
+          aria-label="Язык сайта"
+          data-i18n-aria="languageLabel"
+        >
+          <button
+            class="language-option"
+            type="button"
+            data-language="ru"
+            aria-label="Русский"
+            aria-pressed="true"
+          >
+            RU
+          </button>
+          <button
+            class="language-option"
+            type="button"
+            data-language="en"
+            aria-label="English"
+            aria-pressed="false"
+          >
+            EN
+          </button>
+        </div>
+        <div class="topright-copy">
+          <div class="eyebrow" id="sectionLabel">ИЗБРАННЫЕ ПРОЕКТЫ</div>
+          <div class="counter">
+            <span id="count">01</span
+            ><span> / <span id="totalCount">06</span></span>
+          </div>
         </div>
       </div>
       <div class="giant" id="giant">DZEN</div>
       <section class="info">
-        <div class="category" id="category">WEB DESIGN · DEVELOPMENT</div>
+        <div class="category" id="category">ВЕБ-ДИЗАЙН · РАЗРАБОТКА</div>
         <h2 id="name">DZEN</h2>
         <div class="facts">
           <div class="fact">
-            <b id="type">Business website</b><small>PROJECT TYPE</small>
+            <b id="type">Сайт для бизнеса</b
+            ><small data-i18n="projectTypeLabel">ТИП ПРОЕКТА</small>
           </div>
           <div class="fact">
-            <b id="stack">HTML · CSS · JS</b><small>TECHNOLOGY</small>
+            <b id="stack">HTML · CSS · JS</b
+            ><small data-i18n="technologyLabel">ТЕХНОЛОГИИ</small>
           </div>
           <div class="fact">
-            <b id="status">Live project</b><small>STATUS</small>
+            <b id="status">Проект запущен</b
+            ><small data-i18n="statusLabel">СТАТУС</small>
           </div>
         </div>
       </section>
-      <section class="hero" aria-label="Project preview">
+      <section
+        class="hero"
+        aria-label="Предпросмотр проекта"
+        data-i18n-aria="projectPreviewLabel"
+      >
         <a
           class="mock project active"
           data-id="dzen"
@@ -62,6 +99,8 @@
                 class="site-preview"
                 src="assets/previews/dzen.png"
                 alt="Скриншот главной страницы DZEN"
+                data-alt-ru="Скриншот главной страницы DZEN"
+                data-alt-en="Screenshot of the DZEN homepage"
               />
             </div>
           </div>
@@ -81,6 +120,8 @@
                 class="site-preview"
                 src="assets/previews/pamytniki.png"
                 alt="Скриншот главной страницы Память и К"
+                data-alt-ru="Скриншот главной страницы Память и К"
+                data-alt-en="Screenshot of the Pamytniki homepage"
               />
             </div>
           </div>
@@ -100,6 +141,8 @@
                 class="site-preview"
                 src="assets/previews/booking-bot.png"
                 alt="Скриншот главной страницы репозитория Booking Bot"
+                data-alt-ru="Скриншот главной страницы репозитория Booking Bot"
+                data-alt-en="Screenshot of the Booking Bot repository homepage"
               />
             </div>
           </div>
@@ -119,6 +162,8 @@
                 class="site-preview"
                 src="assets/previews/schedule.png"
                 alt="Скриншот главной страницы репозитория Schedule"
+                data-alt-ru="Скриншот главной страницы репозитория Schedule"
+                data-alt-en="Screenshot of the Schedule repository homepage"
               />
             </div>
           </div>
@@ -128,6 +173,7 @@
           data-id="services"
           role="group"
           aria-label="Услуги и цены"
+          data-i18n-aria="servicesSlideLabel"
         >
           <div class="browser">
             <div class="browserbar"><i></i><i></i><i></i></div>
@@ -135,87 +181,114 @@
               <div class="services-preview">
                 <header class="services-heading">
                   <div>
-                    <div class="services-kicker">ПОНЯТНЫЕ УСЛОВИЯ / 05</div>
-                    <h2>Начнём <span>с малого.</span></h2>
+                    <div class="services-kicker" data-i18n="servicesKicker">
+                      ПОНЯТНЫЕ УСЛОВИЯ / 05
+                    </div>
+                    <h2>
+                      <span
+                        class="services-heading-start"
+                        data-i18n="servicesHeadlineStart"
+                        >Начнём</span
+                      >
+                      <span data-i18n="servicesHeadlineEnd">с малого.</span>
+                    </h2>
                   </div>
-                  <p>Цена зависит от объёма. Итог согласуем заранее.</p>
+                  <p data-i18n="servicesIntro">
+                    Цена зависит от объёма. Итог согласуем заранее.
+                  </p>
                 </header>
                 <div class="service-cards">
                   <article class="service-card">
                     <div class="service-card-top">
-                      <span>01 / ДИЗАЙН</span><span aria-hidden="true">✳</span>
+                      <span data-i18n="designCategory">01 / ДИЗАЙН</span
+                      ><span aria-hidden="true">✳</span>
                     </div>
-                    <h3>Дизайн</h3>
-                    <p class="service-summary">
+                    <h3 data-i18n="designTitle">Дизайн</h3>
+                    <p class="service-summary" data-i18n="designSummary">
                       Оформление для бизнеса и соцсетей.
                     </p>
-                    <p class="service-price">от 15 <small>BYN</small></p>
+                    <p class="service-price">
+                      <span data-i18n="priceFrom">от</span> 15
+                      <small>BYN</small>
+                    </p>
                     <ul>
-                      <li>Афиши и баннеры</li>
-                      <li>Прайсы и меню</li>
-                      <li>Посты и сторис</li>
-                      <li>Карточки товаров</li>
+                      <li data-i18n="designPoster">Афиши и баннеры</li>
+                      <li data-i18n="designMenus">Прайсы и меню</li>
+                      <li data-i18n="designSocial">Посты и сторис</li>
+                      <li data-i18n="designProducts">Карточки товаров</li>
                     </ul>
                     <a
                       href="https://t.me/sn0wroot"
                       target="_blank"
                       rel="noopener"
                     >
-                      Заказать дизайн <span aria-hidden="true">↗</span>
+                      <span data-i18n="designCta">Заказать дизайн</span>
+                      <span aria-hidden="true">↗</span>
                     </a>
                   </article>
                   <article class="service-card service-card-featured">
-                    <div class="service-badge">ЧАСТО ВЫБИРАЮТ</div>
-                    <div class="service-card-top">
-                      <span>02 / WEB</span><span aria-hidden="true">⌘</span>
+                    <div class="service-badge" data-i18n="popularChoice">
+                      ЧАСТО ВЫБИРАЮТ
                     </div>
-                    <h3>Цифровые решения</h3>
-                    <p class="service-summary">
+                    <div class="service-card-top">
+                      <span data-i18n="digitalCategory">02 / WEB</span
+                      ><span aria-hidden="true">⌘</span>
+                    </div>
+                    <h3 data-i18n="digitalTitle">Цифровые решения</h3>
+                    <p class="service-summary" data-i18n="digitalSummary">
                       Инструменты для клиентов и заявок.
                     </p>
-                    <p class="service-price">от 35 <small>BYN</small></p>
+                    <p class="service-price">
+                      <span data-i18n="priceFrom">от</span> 35
+                      <small>BYN</small>
+                    </p>
                     <ul>
-                      <li>Электронные визитки</li>
-                      <li>QR-меню</li>
-                      <li>Формы заявок</li>
-                      <li>Сайты и Telegram-боты</li>
+                      <li data-i18n="digitalCards">Электронные визитки</li>
+                      <li data-i18n="digitalMenu">QR-меню</li>
+                      <li data-i18n="digitalForms">Формы заявок</li>
+                      <li data-i18n="digitalSites">Сайты и Telegram-боты</li>
                     </ul>
                     <a
                       href="https://t.me/sn0wroot"
                       target="_blank"
                       rel="noopener"
                     >
-                      Обсудить задачу <span aria-hidden="true">↗</span>
+                      <span data-i18n="digitalCta">Обсудить задачу</span>
+                      <span aria-hidden="true">↗</span>
                     </a>
                   </article>
                   <article class="service-card">
                     <div class="service-card-top">
-                      <span>03 / ПОДДЕРЖКА</span>
+                      <span data-i18n="supportCategory">03 / ПОДДЕРЖКА</span>
                       <span aria-hidden="true">↗</span>
                     </div>
-                    <h3>Поддержка</h3>
-                    <p class="service-summary">
+                    <h3 data-i18n="supportTitle">Поддержка</h3>
+                    <p class="service-summary" data-i18n="supportSummary">
                       Постоянное оформление материалов.
                     </p>
                     <p class="service-price">
-                      от 120 <small>BYN / мес.</small>
+                      <span data-i18n="priceFrom">от</span> 120
+                      <small data-i18n="perMonth">BYN / мес.</small>
                     </p>
                     <ul>
-                      <li>Пакет публикаций</li>
-                      <li>Сторис и баннеры</li>
-                      <li>Единый визуальный стиль</li>
-                      <li>Планирование материалов</li>
+                      <li data-i18n="supportPosts">Пакет публикаций</li>
+                      <li data-i18n="supportStories">Сторис и баннеры</li>
+                      <li data-i18n="supportStyle">Единый визуальный стиль</li>
+                      <li data-i18n="supportPlanning">
+                        Планирование материалов
+                      </li>
                     </ul>
                     <a
                       href="https://t.me/sn0wroot"
                       target="_blank"
                       rel="noopener"
                     >
-                      Выбрать пакет <span aria-hidden="true">↗</span>
+                      <span data-i18n="supportCta">Выбрать пакет</span>
+                      <span aria-hidden="true">↗</span>
                     </a>
                   </article>
                 </div>
-                <p class="service-note">
+                <p class="service-note" data-i18n="servicesNote">
                   Цены — стартовые. Домен, размещение и дополнительные функции
                   оплачиваются отдельно.
                 </p>
@@ -228,21 +301,33 @@
           data-id="process"
           role="group"
           aria-label="Как мы работаем"
+          data-i18n-aria="processSlideLabel"
         >
           <div class="browser">
             <div class="screen">
               <section class="process-preview">
                 <header class="process-heading">
-                  <div class="process-kicker">КАК МЫ РАБОТАЕМ / 06</div>
-                  <h2>Просто.<br /><span>Понятно. По делу.</span></h2>
-                  <p>Прозрачные условия, понятные этапы и никаких сюрпризов.</p>
+                  <div class="process-kicker" data-i18n="processKicker">
+                    КАК МЫ РАБОТАЕМ / 06
+                  </div>
+                  <h2>
+                    <span
+                      class="process-heading-start"
+                      data-i18n="processHeadlineStart"
+                      >Просто.</span
+                    ><br />
+                    <span data-i18n="processHeadlineEnd">Понятно. По делу.</span>
+                  </h2>
+                  <p data-i18n="processIntro">
+                    Прозрачные условия, понятные этапы и никаких сюрпризов.
+                  </p>
                 </header>
                 <ol>
                   <li>
                     <span>01</span>
                     <div>
-                      <b>Обсуждаем задачу</b>
-                      <p>
+                      <b data-i18n="processStepOne">Обсуждаем задачу</b>
+                      <p data-i18n="processStepOneDescription">
                         Уточняем, что нужно, и предлагаем подходящее решение.
                       </p>
                     </div>
@@ -250,8 +335,8 @@
                   <li>
                     <span>02</span>
                     <div>
-                      <b>Согласуем стоимость</b>
-                      <p>
+                      <b data-i18n="processStepTwo">Согласуем стоимость</b>
+                      <p data-i18n="processStepTwoDescription">
                         Фиксируем объём, сроки, цену и количество правок
                         заранее.
                       </p>
@@ -260,8 +345,8 @@
                   <li>
                     <span>03</span>
                     <div>
-                      <b>Создаём и показываем</b>
-                      <p>
+                      <b data-i18n="processStepThree">Создаём и показываем</b>
+                      <p data-i18n="processStepThreeDescription">
                         Готовим первый вариант и вносим согласованные правки.
                       </p>
                     </div>
@@ -269,8 +354,10 @@
                   <li>
                     <span>04</span>
                     <div>
-                      <b>Передаём результат</b>
-                      <p>Отправляем материалы или публикуем готовый проект.</p>
+                      <b data-i18n="processStepFour">Передаём результат</b>
+                      <p data-i18n="processStepFourDescription">
+                        Отправляем материалы или публикуем готовый проект.
+                      </p>
                     </div>
                   </li>
                 </ol>
@@ -280,38 +367,48 @@
         </div>
       </section>
       <div class="description">
-        <strong id="descTitle">01 / BUSINESS WEBSITE</strong
+        <strong id="descTitle">01 / САЙТ ДЛЯ БИЗНЕСА</strong
         ><span id="desc"
-          >Digital presence for a barbershop: services, care selection and
-          appointment requests in one place.</span
+          >Сайт барбершопа: услуги, уход и запись на приём в одном месте.</span
         >
       </div>
-      <nav class="selector" aria-label="Choose project">
-        <button class="arrow" id="prev" aria-label="Previous project">‹</button>
+      <nav
+        class="selector"
+        aria-label="Выбрать проект"
+        data-i18n-aria="chooseProjectLabel"
+      >
+        <button
+          class="arrow"
+          id="prev"
+          aria-label="Предыдущий проект"
+          data-i18n-aria="previousProjectLabel"
+        >
+          ‹
+        </button>
         <div class="rail" id="rail">
           <button
             class="thumb active"
             data-index="0"
-            aria-label="Open DZEN project"
+            aria-label="Открыть проект DZEN"
             aria-current="true"
           >
             <span>01</span></button
           ><button
             class="thumb"
             data-index="1"
-            aria-label="Open Pamytniki project"
+            aria-label="Открыть проект Память и К"
           >
             <span>02</span></button
           ><button
             class="thumb"
             data-index="2"
-            aria-label="Open Booking Bot project"
+            aria-label="Открыть проект Booking Bot"
           >
             <span>03</span></button
           ><button
             class="thumb"
             data-index="3"
-            aria-label="Open Schedule project"
+            aria-label="Открыть проект Schedule"
           >
             <span>04</span>
           </button>
@@ -322,9 +419,18 @@
             <span>06</span>
           </button>
         </div>
-        <button class="arrow" id="next" aria-label="Next project">›</button>
+        <button
+          class="arrow"
+          id="next"
+          aria-label="Следующий проект"
+          data-i18n-aria="nextProjectLabel"
+        >
+          ›
+        </button>
       </nav>
-      <div class="hint">SCROLL / SWIPE / ← → TO EXPLORE</div>
+      <div class="hint" data-i18n="navigationHint">
+        ЛИСТАЙТЕ / СВАЙП / ← → ДЛЯ ПРОСМОТРА
+      </div>
       <div class="progress"><span id="bar" style="width: 16.67%"></span></div>
       <div class="actions">
         <a
@@ -333,36 +439,203 @@
           href="https://sn0wroot.github.io/dzen/"
           target="_blank"
           rel="noopener"
-          ><span class="key">↗</span> LIVE SITE</a
+          ><span class="key">↗</span
+          ><span data-i18n="liveSiteLabel">САЙТ</span></a
         ><a
           class="action"
           id="repo"
           href="https://github.com/sn0wroot/dzen"
           target="_blank"
           rel="noopener"
-          ><span class="key">G</span> GITHUB</a
+          ><span class="key">G</span
+          ><span data-i18n="githubLabel">GITHUB</span></a
         ><a
           class="action"
           href="https://t.me/sn0wroot"
           target="_blank"
           rel="noopener"
-          ><span class="key">✉</span> CONTACT</a
+          ><span class="key">✉</span
+          ><span data-i18n="contactLabel">КОНТАКТ</span></a
         >
       </div>
     </main>
     <script>
+      const translations = {
+        ru: {
+          brandSubtitle: "ЛИЧНОЕ ПОРТФОЛИО",
+          selectedWorks: "ИЗБРАННЫЕ ПРОЕКТЫ",
+          projectTypeLabel: "ТИП ПРОЕКТА",
+          technologyLabel: "ТЕХНОЛОГИИ",
+          statusLabel: "СТАТУС",
+          projectPreviewLabel: "Предпросмотр проекта",
+          languageLabel: "Язык сайта",
+          chooseProjectLabel: "Выбрать проект",
+          previousProjectLabel: "Предыдущий проект",
+          nextProjectLabel: "Следующий проект",
+          navigationHint: "ЛИСТАЙТЕ / СВАЙП / ← → ДЛЯ ПРОСМОТРА",
+          liveSiteLabel: "САЙТ",
+          githubLabel: "GITHUB",
+          contactLabel: "КОНТАКТ",
+          servicesSlideLabel: "Услуги и цены",
+          processSlideLabel: "Как мы работаем",
+          portfolioTitle: "Портфолио SN0WROOT",
+          metaDescription:
+            "SN0WROOT — личное портфолио. Сайты, цифровые решения, дизайн и автоматизация.",
+          ogDescription: "Избранные проекты: веб-дизайн, разработка и автоматизация.",
+          servicesKicker: "ПОНЯТНЫЕ УСЛОВИЯ / 05",
+          servicesHeadlineStart: "Начнём",
+          servicesHeadlineEnd: "с малого.",
+          servicesIntro: "Цена зависит от объёма. Итог согласуем заранее.",
+          designCategory: "01 / ДИЗАЙН",
+          designTitle: "Дизайн",
+          designSummary: "Оформление для бизнеса и соцсетей.",
+          priceFrom: "от",
+          designPoster: "Афиши и баннеры",
+          designMenus: "Прайсы и меню",
+          designSocial: "Посты и сторис",
+          designProducts: "Карточки товаров",
+          designCta: "Заказать дизайн",
+          popularChoice: "ЧАСТО ВЫБИРАЮТ",
+          digitalCategory: "02 / WEB",
+          digitalTitle: "Цифровые решения",
+          digitalSummary: "Инструменты для клиентов и заявок.",
+          digitalCards: "Электронные визитки",
+          digitalMenu: "QR-меню",
+          digitalForms: "Формы заявок",
+          digitalSites: "Сайты и Telegram-боты",
+          digitalCta: "Обсудить задачу",
+          supportCategory: "03 / ПОДДЕРЖКА",
+          supportTitle: "Поддержка",
+          supportSummary: "Постоянное оформление материалов.",
+          perMonth: "BYN / мес.",
+          supportPosts: "Пакет публикаций",
+          supportStories: "Сторис и баннеры",
+          supportStyle: "Единый визуальный стиль",
+          supportPlanning: "Планирование материалов",
+          supportCta: "Выбрать пакет",
+          servicesNote:
+            "Цены — стартовые. Домен, размещение и дополнительные функции оплачиваются отдельно.",
+          processKicker: "КАК МЫ РАБОТАЕМ / 06",
+          processHeadlineStart: "Просто.",
+          processHeadlineEnd: "Понятно. По делу.",
+          processIntro: "Прозрачные условия, понятные этапы и никаких сюрпризов.",
+          processStepOne: "Обсуждаем задачу",
+          processStepOneDescription:
+            "Уточняем, что нужно, и предлагаем подходящее решение.",
+          processStepTwo: "Согласуем стоимость",
+          processStepTwoDescription:
+            "Фиксируем объём, сроки, цену и количество правок заранее.",
+          processStepThree: "Создаём и показываем",
+          processStepThreeDescription:
+            "Готовим первый вариант и вносим согласованные правки.",
+          processStepFour: "Передаём результат",
+          processStepFourDescription:
+            "Отправляем материалы или публикуем готовый проект.",
+          openProjectLabel: "Открыть проект",
+          openRepositoryLabel: "Открыть репозиторий",
+        },
+        en: {
+          brandSubtitle: "PERSONAL PORTFOLIO",
+          selectedWorks: "SELECTED WORKS",
+          projectTypeLabel: "PROJECT TYPE",
+          technologyLabel: "TECHNOLOGY",
+          statusLabel: "STATUS",
+          projectPreviewLabel: "Project preview",
+          languageLabel: "Site language",
+          chooseProjectLabel: "Choose a project",
+          previousProjectLabel: "Previous project",
+          nextProjectLabel: "Next project",
+          navigationHint: "SCROLL / SWIPE / ← → TO EXPLORE",
+          liveSiteLabel: "LIVE SITE",
+          githubLabel: "GITHUB",
+          contactLabel: "CONTACT",
+          servicesSlideLabel: "Services and pricing",
+          processSlideLabel: "How we work",
+          portfolioTitle: "SN0WROOT Portfolio",
+          metaDescription:
+            "SN0WROOT — personal portfolio. Websites, digital products, design and automation.",
+          ogDescription:
+            "Selected projects: web design, development and automation.",
+          servicesKicker: "CLEAR PRICING / 05",
+          servicesHeadlineStart: "Start",
+          servicesHeadlineEnd: "with the basics.",
+          servicesIntro: "Price depends on scope. The total is agreed in advance.",
+          designCategory: "01 / DESIGN",
+          designTitle: "Design",
+          designSummary: "Design for businesses and social media.",
+          priceFrom: "from",
+          designPoster: "Posters and banners",
+          designMenus: "Price lists and menus",
+          designSocial: "Posts and stories",
+          designProducts: "Product cards",
+          designCta: "Order design",
+          popularChoice: "POPULAR CHOICE",
+          digitalCategory: "02 / WEB",
+          digitalTitle: "Digital solutions",
+          digitalSummary: "Tools to connect with clients and collect requests.",
+          digitalCards: "Digital business cards",
+          digitalMenu: "QR menus",
+          digitalForms: "Request forms",
+          digitalSites: "Websites and Telegram bots",
+          digitalCta: "Discuss your project",
+          supportCategory: "03 / MONTHLY",
+          supportTitle: "Support",
+          supportSummary: "Ongoing design support for your business.",
+          perMonth: "BYN / month",
+          supportPosts: "Monthly post package",
+          supportStories: "Stories and banners",
+          supportStyle: "Consistent visual style",
+          supportPlanning: "Content planning",
+          supportCta: "Choose a package",
+          servicesNote:
+            "Starting prices. Domain, hosting and additional features are charged separately.",
+          processKicker: "HOW WE WORK / 06",
+          processHeadlineStart: "Simple.",
+          processHeadlineEnd: "Clear. Done right.",
+          processIntro: "Clear terms, clear steps, no surprises.",
+          processStepOne: "Discuss the task",
+          processStepOneDescription:
+            "We clarify what you need and suggest a suitable solution.",
+          processStepTwo: "Agree on the price",
+          processStepTwoDescription:
+            "We confirm scope, timeline, price and revisions in advance.",
+          processStepThree: "Create and review",
+          processStepThreeDescription:
+            "We prepare a first version and make the agreed revisions.",
+          processStepFour: "Deliver the result",
+          processStepFourDescription:
+            "We send the finished materials or publish the project.",
+          openProjectLabel: "Open project",
+          openRepositoryLabel: "Open repository",
+        },
+      };
       const projects = [
         {
           id: "dzen",
-          name: "DZEN",
-          category: "WEB DESIGN · DEVELOPMENT",
-          type: "Business website",
-          stack: "HTML · CSS · JS",
-          status: "Live project",
-          descTitle: "01 / BUSINESS WEBSITE",
-          desc: "Digital presence for a barbershop: services, care selection and appointment requests in one place.",
           live: "https://sn0wroot.github.io/dzen/",
           repo: "https://github.com/sn0wroot/dzen",
+          copy: {
+            ru: {
+              name: "DZEN",
+              category: "ВЕБ-ДИЗАЙН · РАЗРАБОТКА",
+              type: "Сайт для бизнеса",
+              stack: "HTML · CSS · JS",
+              status: "Проект запущен",
+              descTitle: "01 / САЙТ ДЛЯ БИЗНЕСА",
+              desc: "Сайт барбершопа: услуги, уход и запись на приём в одном месте.",
+              thumbLabel: "Открыть проект DZEN",
+            },
+            en: {
+              name: "DZEN",
+              category: "WEB DESIGN · DEVELOPMENT",
+              type: "Business website",
+              stack: "HTML · CSS · JS",
+              status: "Live project",
+              descTitle: "01 / BUSINESS WEBSITE",
+              desc: "A barbershop website for services, hair care and appointment requests.",
+              thumbLabel: "Open DZEN project",
+            },
+          },
           theme: [
             "#b7b09d",
             "#eee8db",
@@ -377,15 +650,30 @@
         },
         {
           id: "pamytniki",
-          name: "PAMYTNIKI",
-          category: "WEB DESIGN · DEVELOPMENT",
-          type: "Corporate website",
-          stack: "HTML · CSS · JS",
-          status: "Live project",
-          descTitle: "02 / CORPORATE WEBSITE",
-          desc: "A clear digital showcase for a granite memorial workshop, with product catalogue, services and customer contacts.",
           live: "https://sn0wroot.github.io/Pamytniki/",
           repo: "https://github.com/sn0wroot/Pamytniki",
+          copy: {
+            ru: {
+              name: "ПАМЯТЬ И К",
+              category: "ВЕБ-ДИЗАЙН · РАЗРАБОТКА",
+              type: "Корпоративный сайт",
+              stack: "HTML · CSS · JS",
+              status: "Проект запущен",
+              descTitle: "02 / КОРПОРАТИВНЫЙ САЙТ",
+              desc: "Сайт мастерской памятников: каталог, услуги и контакты для клиентов.",
+              thumbLabel: "Открыть проект Память и К",
+            },
+            en: {
+              name: "PAMYTNIKI",
+              category: "WEB DESIGN · DEVELOPMENT",
+              type: "Corporate website",
+              stack: "HTML · CSS · JS",
+              status: "Live project",
+              descTitle: "02 / CORPORATE WEBSITE",
+              desc: "A digital showcase for a granite memorial workshop, with a product catalogue and customer contacts.",
+              thumbLabel: "Open Pamytniki project",
+            },
+          },
           theme: [
             "#33383b",
             "#a6abad",
@@ -400,15 +688,30 @@
         },
         {
           id: "booking",
-          name: "BOOKING BOT",
-          category: "AUTOMATION · TELEGRAM",
-          type: "Booking automation",
-          stack: "PYTHON · AIOGRAM",
-          status: "In development",
-          descTitle: "03 / TELEGRAM AUTOMATION",
-          desc: "A booking assistant concept for appointments, schedule management, confirmations and reminders.",
           live: "https://github.com/sn0wroot/booking_bot",
           repo: "https://github.com/sn0wroot/booking_bot",
+          copy: {
+            ru: {
+              name: "BOOKING BOT",
+              category: "АВТОМАТИЗАЦИЯ · TELEGRAM",
+              type: "Бот для записи",
+              stack: "PYTHON · AIOGRAM",
+              status: "В разработке",
+              descTitle: "03 / TELEGRAM-АВТОМАТИЗАЦИЯ",
+              desc: "Ассистент для записи, управления расписанием, подтверждений и напоминаний.",
+              thumbLabel: "Открыть проект Booking Bot",
+            },
+            en: {
+              name: "BOOKING BOT",
+              category: "AUTOMATION · TELEGRAM",
+              type: "Booking automation",
+              stack: "PYTHON · AIOGRAM",
+              status: "In development",
+              descTitle: "03 / TELEGRAM AUTOMATION",
+              desc: "A booking assistant for appointments, schedule management, confirmations and reminders.",
+              thumbLabel: "Open Booking Bot project",
+            },
+          },
           theme: [
             "#344c70",
             "#a9c3e8",
@@ -423,15 +726,30 @@
         },
         {
           id: "schedule",
-          name: "SCHEDULE",
-          category: "IOS · APPLICATION",
-          type: "iOS application",
-          stack: "SWIFT · IOS",
-          status: "In development",
-          descTitle: "04 / IOS APPLICATION",
-          desc: "A student timetable application for BrSTU, designed to make everyday schedule access simpler.",
           live: "https://github.com/sn0wroot/Schedule",
           repo: "https://github.com/sn0wroot/Schedule",
+          copy: {
+            ru: {
+              name: "SCHEDULE",
+              category: "IOS · ПРИЛОЖЕНИЕ",
+              type: "Приложение для iOS",
+              stack: "SWIFT · IOS",
+              status: "В разработке",
+              descTitle: "04 / ПРИЛОЖЕНИЕ ДЛЯ IOS",
+              desc: "Приложение с расписанием для студентов БрГТУ.",
+              thumbLabel: "Открыть проект Schedule",
+            },
+            en: {
+              name: "SCHEDULE",
+              category: "IOS · APPLICATION",
+              type: "iOS application",
+              stack: "SWIFT · IOS",
+              status: "In development",
+              descTitle: "04 / IOS APPLICATION",
+              desc: "A student timetable app for BrSTU, designed to make schedules easier to access.",
+              thumbLabel: "Open Schedule project",
+            },
+          },
           theme: [
             "#9dbbd7",
             "#e6f0f8",
@@ -446,16 +764,32 @@
         },
         {
           id: "services",
-          name: "УСЛУГИ",
-          eyebrow: "УСЛУГИ И ЦЕНЫ",
-          category: "ДИЗАЙН · WEB · ПОДДЕРЖКА",
-          type: "Дизайн и цифровые решения",
-          stack: "СТАРТОВЫЕ ЦЕНЫ В BYN",
-          status: "Обсудим вашу задачу",
-          descTitle: "05 / УСЛУГИ И ЦЕНЫ",
-          desc: "Дизайн, цифровые решения и поддержка для вашего проекта.",
           live: "https://t.me/sn0wroot",
           repo: "https://t.me/sn0wroot",
+          copy: {
+            ru: {
+              name: "УСЛУГИ",
+              eyebrow: "УСЛУГИ И ЦЕНЫ",
+              category: "ДИЗАЙН · WEB · ПОДДЕРЖКА",
+              type: "Дизайн и цифровые решения",
+              stack: "СТАРТОВЫЕ ЦЕНЫ В BYN",
+              status: "Обсудим вашу задачу",
+              descTitle: "05 / УСЛУГИ И ЦЕНЫ",
+              desc: "Дизайн, цифровые решения и поддержка для вашего проекта.",
+              thumbLabel: "Услуги и цены",
+            },
+            en: {
+              name: "SERVICES",
+              eyebrow: "SERVICES & PRICING",
+              category: "DESIGN · WEB · SUPPORT",
+              type: "Design and digital solutions",
+              stack: "STARTING PRICES IN BYN",
+              status: "Let's discuss your project",
+              descTitle: "05 / SERVICES & PRICING",
+              desc: "Design, digital solutions and ongoing support for your project.",
+              thumbLabel: "Services and pricing",
+            },
+          },
           theme: [
             "#261d1a",
             "#3a2924",
@@ -470,16 +804,32 @@
         },
         {
           id: "process",
-          name: "ПРОЦЕСС",
-          eyebrow: "КАК МЫ РАБОТАЕМ",
-          category: "ПРОСТО · ПОНЯТНО · ПО ДЕЛУ",
-          type: "Четыре понятных этапа",
-          stack: "УСЛОВИЯ СОГЛАСУЕМ ЗАРАНЕЕ",
-          status: "Без сюрпризов",
-          descTitle: "06 / КАК МЫ РАБОТАЕМ",
-          desc: "От первого обсуждения до готового результата.",
           live: "https://t.me/sn0wroot",
           repo: "https://t.me/sn0wroot",
+          copy: {
+            ru: {
+              name: "ПРОЦЕСС",
+              eyebrow: "КАК МЫ РАБОТАЕМ",
+              category: "ПРОСТО · ПОНЯТНО · ПО ДЕЛУ",
+              type: "Четыре понятных этапа",
+              stack: "УСЛОВИЯ СОГЛАСУЕМ ЗАРАНЕЕ",
+              status: "Без сюрпризов",
+              descTitle: "06 / КАК МЫ РАБОТАЕМ",
+              desc: "От первого обсуждения до готового результата.",
+              thumbLabel: "Как мы работаем",
+            },
+            en: {
+              name: "PROCESS",
+              eyebrow: "HOW WE WORK",
+              category: "SIMPLE · CLEAR · RELIABLE",
+              type: "Four clear steps",
+              stack: "TERMS AGREED IN ADVANCE",
+              status: "No surprises",
+              descTitle: "06 / HOW WE WORK",
+              desc: "From the first conversation to the finished result.",
+              thumbLabel: "How we work",
+            },
+          },
           theme: [
             "#f3e7d8",
             "#f8efe3",
@@ -497,8 +847,82 @@
         busy = false,
         queued = null,
         lastWheel = 0,
-        touchX = 0;
+        touchX = 0,
+        language =
+          localStorage.getItem("portfolio-language") === "en" ? "en" : "ru";
       const $ = (s) => document.querySelector(s);
+
+      function renderProjectCopy(n) {
+        const project = projects[n];
+        const copy = project.copy[language];
+        const text = translations[language];
+
+        $("#sectionLabel").textContent = copy.eyebrow || text.selectedWorks;
+        $("#giant").textContent = copy.name;
+        $("#name").textContent = copy.name;
+        $("#category").textContent = copy.category;
+        $("#type").textContent = copy.type;
+        $("#stack").textContent = copy.stack;
+        $("#status").textContent = copy.status;
+        $("#descTitle").textContent = copy.descTitle;
+        $("#desc").textContent = copy.desc;
+        $("#live").href = project.live;
+        $("#repo").href = project.repo;
+        $("#live").setAttribute("aria-label", `${text.openProjectLabel}: ${copy.name}`);
+        $("#repo").setAttribute(
+          "aria-label",
+          `${text.openRepositoryLabel}: ${copy.name}`,
+        );
+        document.title = `${copy.name} — ${text.portfolioTitle}`;
+        document.querySelector('meta[name="description"]').content =
+          text.metaDescription;
+        document.querySelector('meta[property="og:title"]').content =
+          document.title;
+        document.querySelector('meta[property="og:description"]').content =
+          text.ogDescription;
+
+        document.querySelectorAll("[data-i18n]").forEach((element) => {
+          element.textContent = text[element.dataset.i18n];
+        });
+        document.querySelectorAll("[data-i18n-aria]").forEach((element) => {
+          element.setAttribute(
+            "aria-label",
+            text[element.dataset.i18nAria],
+          );
+        });
+        document.querySelectorAll("[data-alt-ru]").forEach((image) => {
+          image.alt = image.dataset[language === "ru" ? "altRu" : "altEn"];
+        });
+        document.querySelectorAll(".thumb").forEach((button, i) => {
+          button.setAttribute(
+            "aria-label",
+            projects[i].copy[language].thumbLabel,
+          );
+        });
+        document.querySelectorAll(".hero .project").forEach((link) => {
+          const item = projects.find(
+            (entry) => entry.id === link.dataset.id,
+          );
+          link.setAttribute(
+            "aria-label",
+            `${text.openProjectLabel}: ${item.copy[language].name}`,
+          );
+        });
+      }
+
+      function setLanguage(nextLanguage) {
+        if (!Object.hasOwn(translations, nextLanguage)) return;
+        language = nextLanguage;
+        localStorage.setItem("portfolio-language", language);
+        document.documentElement.lang = language;
+        document.querySelectorAll(".language-option").forEach((button) => {
+          const isActive = button.dataset.language === language;
+          button.classList.toggle("active", isActive);
+          button.setAttribute("aria-pressed", String(isActive));
+        });
+        renderProjectCopy(current);
+      }
+
       function go(n, source = "user") {
         n = Math.max(0, Math.min(projects.length - 1, n));
         if (n === current || busy) return;
@@ -506,7 +930,6 @@
         const p = projects[n];
         busy = true;
         $("#stage").dataset.slide = p.id;
-        $("#sectionLabel").textContent = p.eyebrow || "SELECTED WORKS";
         $("#totalCount").textContent = String(projects.length).padStart(2, "0");
         document.documentElement.style.setProperty("--bgA", p.theme[0]);
         document.documentElement.style.setProperty("--bgB", p.theme[1]);
@@ -518,17 +941,7 @@
         document.documentElement.style.setProperty("--gold", p.theme[7]);
         document.documentElement.style.setProperty("--shadow", p.theme[8]);
         $("#count").textContent = String(n + 1).padStart(2, "0");
-        $("#giant").textContent = p.name;
-        $("#name").textContent = p.name;
-        $("#category").textContent = p.category;
-        $("#type").textContent = p.type;
-        $("#stack").textContent = p.stack;
-        $("#status").textContent = p.status;
-        $("#descTitle").textContent = p.descTitle;
-        $("#desc").textContent = p.desc;
-        $("#live").href = p.live;
-        $("#repo").href = p.repo;
-        document.title = p.name + " — SN0WROOT Portfolio";
+        renderProjectCopy(n);
         document
           .querySelectorAll(".project")
           .forEach((el) =>
@@ -561,6 +974,10 @@
       document
         .querySelectorAll(".thumb")
         .forEach((b) => (b.onclick = () => go(+b.dataset.index)));
+      document.querySelectorAll(".language-option").forEach((button) => {
+        button.onclick = () => setLanguage(button.dataset.language);
+      });
+      setLanguage(language);
       window.addEventListener("keydown", (e) => {
         if (["ArrowRight", "ArrowDown"].includes(e.key)) {
           e.preventDefault();
