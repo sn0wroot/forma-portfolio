@@ -1335,3 +1335,20 @@ a {
   .actions { flex-wrap: wrap; gap: 8px; justify-content: flex-start; }
   .intro-actions { gap: 10px; }
 }
+/* Keep the seven project selectors within the available width. */
+@media (min-width: 1001px) and (max-width: 1150px) {
+  .selector { gap: 12px; }
+  .rail { gap: 8px; }
+  .thumb { width: 48px; height: 48px; }
+}
+@media (max-width: 360px) {
+  .thumb { width: 27px; height: 27px; }
+  .thumb span { font-size: 9px; }
+  .selector { gap: 4px; }
+  .arrow { width: 24px; height: 24px; }
+}
+@media (min-width: 1001px) and (min-aspect-ratio: 1/1) {
+  .stage[data-slide="labdesk"] .giant {
+    font-size: clamp(64px, 10vw, 150px);
+  }
+}

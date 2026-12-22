@@ -15,7 +15,7 @@
     />
     <meta property="og:type" content="website" />
     <title>SN0WROOT — сайты и автоматизация для бизнеса</title>
-    <link rel="stylesheet" href="style-v3.css" />
+    <link rel="stylesheet" href="style-v4.css" />
   </head>
   <body>
     <main class="stage" id="stage">
@@ -65,7 +65,7 @@
           <div class="eyebrow" id="sectionLabel">ИЗБРАННЫЕ ПРОЕКТЫ</div>
           <div class="counter">
             <span id="count">01</span
-            ><span> / <span id="totalCount">06</span></span>
+            ><span> / <span id="totalCount">07</span></span>
           </div>
         </div>
       </div>
@@ -177,6 +177,24 @@
             </div>
           </div>
         </a>
+        <a
+          class="mock project"
+          data-id="labdesk"
+          href="https://labdesk-miniapp-7c4e.legendakaide.workers.dev/"
+          target="_blank"
+          rel="noopener"
+          aria-label="Открыть LabDesk"
+        >
+          <div class="browser">
+            <div class="browserbar"><i></i><i></i><i></i></div>
+            <div class="screen">
+              <img class="site-preview" src="assets/previews/labdesk.svg"
+                alt="Иллюстрация интерфейса кабинета LabDesk"
+                data-alt-ru="Иллюстрация интерфейса кабинета LabDesk"
+                data-alt-en="Illustration of the LabDesk dashboard" />
+            </div>
+          </div>
+        </a>
         <div
           class="mock project service-offer"
           data-id="services"
@@ -191,7 +209,7 @@
                 <header class="services-heading">
                   <div>
                     <div class="services-kicker" data-i18n="servicesKicker">
-                      ПОНЯТНЫЕ УСЛОВИЯ / 05
+                      ПОНЯТНЫЕ УСЛОВИЯ / 06
                     </div>
                     <h2>
                       <span
@@ -320,7 +338,7 @@
               <section class="process-preview">
                 <header class="process-heading">
                   <div class="process-kicker" data-i18n="processKicker">
-                    КАК МЫ РАБОТАЕМ / 06
+                    КАК МЫ РАБОТАЕМ / 07
                   </div>
                   <h2>
                     <span
@@ -424,11 +442,14 @@
           >
             <span>04</span>
           </button>
-          <button class="thumb" data-index="4" aria-label="Услуги и цены">
+          <button class="thumb" data-index="4" aria-label="Открыть проект LabDesk">
             <span>05</span>
           </button>
-          <button class="thumb" data-index="5" aria-label="Как мы работаем">
+          <button class="thumb" data-index="5" aria-label="Услуги и цены">
             <span>06</span>
+          </button>
+          <button class="thumb" data-index="6" aria-label="Как мы работаем">
+            <span>07</span>
           </button>
         </div>
         <button
@@ -460,7 +481,7 @@
           target="_blank"
           rel="noopener"
           ><span class="key">G</span
-          ><span data-i18n="githubLabel">GITHUB</span></a
+          ><span id="repo-label">GITHUB</span></a
         ><button class="action action-contact" type="button" data-brief
           ><span class="key">✉</span><span data-i18n="discussProject">Обсудить проект</span></button
         >
@@ -521,6 +542,8 @@
           navigationHint: "ЛИСТАЙТЕ / СВАЙП / ← → ДЛЯ ПРОСМОТРА",
           liveSiteLabel: "САЙТ",
           githubLabel: "GITHUB",
+          privateRepoLabel: "ПРИВАТНЫЙ КОД",
+          privateRepoAria: "Открыть приватный репозиторий (требуется доступ)",
           contactLabel: "КОНТАКТ",
           servicesSlideLabel: "Услуги и цены",
           processSlideLabel: "Как мы работаем",
@@ -528,7 +551,7 @@
           metaDescription:
             "SN0WROOT — личное портфолио. Сайты, цифровые решения, дизайн и автоматизация.",
           ogDescription: "Избранные проекты: веб-дизайн, разработка и автоматизация.",
-          servicesKicker: "ПОНЯТНЫЕ УСЛОВИЯ / 05",
+          servicesKicker: "ПОНЯТНЫЕ УСЛОВИЯ / 06",
           servicesHeadlineStart: "Начнём",
           servicesHeadlineEnd: "с малого.",
           servicesIntro: "Цена зависит от объёма. Итог согласуем заранее.",
@@ -561,7 +584,7 @@
           supportCta: "Выбрать пакет",
           servicesNote:
             "Цены — стартовые. Домен, размещение и дополнительные функции оплачиваются отдельно.",
-          processKicker: "КАК МЫ РАБОТАЕМ / 06",
+          processKicker: "КАК МЫ РАБОТАЕМ / 07",
           processHeadlineStart: "Просто.",
           processHeadlineEnd: "Понятно. По делу.",
           processIntro: "Прозрачные условия, понятные этапы и никаких сюрпризов.",
@@ -613,6 +636,8 @@
           navigationHint: "SCROLL / SWIPE / ← → TO EXPLORE",
           liveSiteLabel: "LIVE SITE",
           githubLabel: "GITHUB",
+          privateRepoLabel: "PRIVATE CODE",
+          privateRepoAria: "Open private repository (access required)",
           contactLabel: "CONTACT",
           servicesSlideLabel: "Services and pricing",
           processSlideLabel: "How we work",
@@ -621,7 +646,7 @@
             "SN0WROOT — personal portfolio. Websites, digital products, design and automation.",
           ogDescription:
             "Selected projects: web design, development and automation.",
-          servicesKicker: "CLEAR PRICING / 05",
+          servicesKicker: "CLEAR PRICING / 06",
           servicesHeadlineStart: "Start",
           servicesHeadlineEnd: "with the basics.",
           servicesIntro: "Price depends on scope. The total is agreed in advance.",
@@ -654,7 +679,7 @@
           supportCta: "Choose a package",
           servicesNote:
             "Starting prices. Domain, hosting and additional features are charged separately.",
-          processKicker: "HOW WE WORK / 06",
+          processKicker: "HOW WE WORK / 07",
           processHeadlineStart: "Simple.",
           processHeadlineEnd: "Clear. Done right.",
           processIntro: "Clear terms, clear steps, no surprises.",
@@ -824,6 +849,38 @@
           ],
         },
         {
+          id: "labdesk",
+          live: "https://labdesk-miniapp-7c4e.legendakaide.workers.dev/",
+          repo: "https://github.com/sn0wroot/labdesk-cloudflare",
+          private: true,
+          copy: {
+            ru: {
+              name: "LABDESK",
+              category: "WEB APP · CLOUD",
+              type: "Кабинет заказов",
+              stack: "CLOUDFLARE WORKERS",
+              status: "Приватный репозиторий",
+              descTitle: "05 / ВЕБ-ПРИЛОЖЕНИЕ",
+              desc: "Кабинет заказов с выбором тарифа, загрузкой файлов и просмотром статуса заказов.",
+              thumbLabel: "Открыть проект LabDesk",
+            },
+            en: {
+              name: "LABDESK",
+              category: "WEB APP · CLOUD",
+              type: "Order workspace",
+              stack: "CLOUDFLARE WORKERS",
+              status: "Private repository",
+              descTitle: "05 / WEB APPLICATION",
+              desc: "An order workspace with plan selection, file attachments and an order dashboard.",
+              thumbLabel: "Open LabDesk project",
+            },
+          },
+          theme: [
+            "#a59ae1", "#e1ddfa", "#7566bb", "#f8f5ff",
+            "#241d42", "#514477", "#3e3174", "#b9aaf8",
+          ],
+        },
+        {
           id: "services",
           live: "https://t.me/sn0wroot",
           repo: "https://t.me/sn0wroot",
@@ -835,7 +892,7 @@
               type: "Дизайн и цифровые решения",
               stack: "СТАРТОВЫЕ ЦЕНЫ В BYN",
               status: "Обсудим вашу задачу",
-              descTitle: "05 / УСЛУГИ И ЦЕНЫ",
+              descTitle: "06 / УСЛУГИ И ЦЕНЫ",
               desc: "Дизайн, цифровые решения и поддержка для вашего проекта.",
               thumbLabel: "Услуги и цены",
             },
@@ -846,7 +903,7 @@
               type: "Design and digital solutions",
               stack: "STARTING PRICES IN BYN",
               status: "Let's discuss your project",
-              descTitle: "05 / SERVICES & PRICING",
+              descTitle: "06 / SERVICES & PRICING",
               desc: "Design, digital solutions and ongoing support for your project.",
               thumbLabel: "Services and pricing",
             },
@@ -874,7 +931,7 @@
               type: "Четыре понятных этапа",
               stack: "УСЛОВИЯ СОГЛАСУЕМ ЗАРАНЕЕ",
               status: "Без сюрпризов",
-              descTitle: "06 / КАК МЫ РАБОТАЕМ",
+              descTitle: "07 / КАК МЫ РАБОТАЕМ",
               desc: "От первого обсуждения до готового результата.",
               thumbLabel: "Как мы работаем",
             },
@@ -885,7 +942,7 @@
               type: "Four clear steps",
               stack: "TERMS AGREED IN ADVANCE",
               status: "No surprises",
-              descTitle: "06 / HOW WE WORK",
+              descTitle: "07 / HOW WE WORK",
               desc: "From the first conversation to the finished result.",
               thumbLabel: "How we work",
             },
@@ -931,9 +988,10 @@
         $("#live").hidden = !isCase;
         $("#repo").hidden = !isCase;
         $("#live").setAttribute("aria-label", `${text.openProjectLabel}: ${copy.name}`);
+        $("#repo-label").textContent = project.private ? text.privateRepoLabel : text.githubLabel;
         $("#repo").setAttribute(
           "aria-label",
-          `${text.openRepositoryLabel}: ${copy.name}`,
+          project.private ? text.privateRepoAria : `${text.openRepositoryLabel}: ${copy.name}`,
         );
         document.title = language === "ru"
           ? "SN0WROOT — сайты и автоматизация для бизнеса"
