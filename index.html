@@ -8,13 +8,13 @@
       name="description"
       content="SN0WROOT — личное портфолио. Сайты, цифровые решения, дизайн и автоматизация."
     />
-    <meta property="og:title" content="DZEN — Портфолио SN0WROOT" />
+    <meta property="og:title" content="SN0WROOT — сайты и автоматизация для бизнеса" />
     <meta
       property="og:description"
       content="Избранные проекты: веб-дизайн, разработка и автоматизация."
     />
     <meta property="og:type" content="website" />
-    <title>DZEN — Портфолио SN0WROOT</title>
+    <title>SN0WROOT — сайты и автоматизация для бизнеса</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
@@ -25,6 +25,15 @@
           SN0WROOT<small data-i18n="brandSubtitle">ЛИЧНОЕ ПОРТФОЛИО</small>
         </div>
       </header>
+      <section class="client-intro" aria-labelledby="intro-title">
+        <p class="intro-kicker" data-i18n="introKicker">ДЛЯ БИЗНЕСА</p>
+        <h1 id="intro-title" data-i18n="introTitle">Сайты и боты для вашего бизнеса</h1>
+        <p class="intro-copy" data-i18n="introCopy">Помогаю представить услуги, принимать заявки и автоматизировать запись.</p>
+        <div class="intro-actions">
+          <button class="primary-cta" type="button" data-brief data-i18n="discussProject">Обсудить проект</button>
+          <button class="services-link" type="button" id="show-services" data-i18n="viewServices">Услуги и цены ↓</button>
+        </div>
+      </section>
       <div class="topright">
         <div
           class="language-switch"
@@ -221,6 +230,7 @@
                       href="https://t.me/sn0wroot"
                       target="_blank"
                       rel="noopener"
+                      data-brief-service="design"
                     >
                       <span data-i18n="designCta">Заказать дизайн</span>
                       <span aria-hidden="true">↗</span>
@@ -252,6 +262,7 @@
                       href="https://t.me/sn0wroot"
                       target="_blank"
                       rel="noopener"
+                      data-brief-service="site"
                     >
                       <span data-i18n="digitalCta">Обсудить задачу</span>
                       <span aria-hidden="true">↗</span>
@@ -282,6 +293,7 @@
                       href="https://t.me/sn0wroot"
                       target="_blank"
                       rel="noopener"
+                      data-brief-service="support"
                     >
                       <span data-i18n="supportCta">Выбрать пакет</span>
                       <span aria-hidden="true">↗</span>
@@ -449,19 +461,53 @@
           rel="noopener"
           ><span class="key">G</span
           ><span data-i18n="githubLabel">GITHUB</span></a
-        ><a
-          class="action"
-          href="https://t.me/sn0wroot"
-          target="_blank"
-          rel="noopener"
-          ><span class="key">✉</span
-          ><span data-i18n="contactLabel">КОНТАКТ</span></a
+        ><button class="action action-contact" type="button" data-brief
+          ><span class="key">✉</span><span data-i18n="discussProject">Обсудить проект</span></button
         >
       </div>
     </main>
+    <dialog class="brief-dialog" id="brief-dialog" aria-labelledby="brief-title">
+      <form id="brief-form">
+        <button class="dialog-close" type="button" id="close-brief" aria-label="Закрыть" data-i18n-aria="closeLabel">×</button>
+        <p class="intro-kicker" data-i18n="briefKicker">НОВЫЙ ПРОЕКТ</p>
+        <h2 id="brief-title" data-i18n="briefTitle">Расскажите о задаче</h2>
+        <p data-i18n="briefIntro">Выберите услугу и при желании добавьте детали. Откроется Telegram с черновиком сообщения.</p>
+        <label for="brief-service" data-i18n="briefService">Что нужно?</label>
+        <select id="brief-service" name="service">
+          <option value="site" data-i18n="briefSite">Сайт или лендинг</option>
+          <option value="bot" data-i18n="briefBot">Telegram-бот</option>
+          <option value="design" data-i18n="briefDesign">Дизайн</option>
+          <option value="support" data-i18n="briefSupport">Ежемесячная поддержка</option>
+          <option value="other" data-i18n="briefOther">Другая задача</option>
+        </select>
+        <label for="brief-details" data-i18n="briefDetails">Детали (необязательно)</label>
+        <textarea id="brief-details" name="details" rows="4" maxlength="1000" data-i18n-placeholder="briefPlaceholder" placeholder="Например, сайт для студии с формой записи"></textarea>
+        <button class="primary-cta" type="submit" data-i18n="briefSubmit">Открыть Telegram ↗</button>
+        <a class="direct-contact" href="https://t.me/sn0wroot" target="_blank" rel="noopener" data-i18n="directContact">Написать напрямую @sn0wroot</a>
+      </form>
+    </dialog>
     <script>
       const translations = {
         ru: {
+          introKicker: "ДЛЯ БИЗНЕСА",
+          introTitle: "Сайты и боты для вашего бизнеса",
+          introCopy: "Помогаю представить услуги, принимать заявки и автоматизировать запись.",
+          discussProject: "Обсудить проект",
+          viewServices: "Услуги и цены ↓",
+          closeLabel: "Закрыть",
+          briefKicker: "НОВЫЙ ПРОЕКТ",
+          briefTitle: "Расскажите о задаче",
+          briefIntro: "Выберите услугу и при желании добавьте детали. Откроется Telegram с черновиком сообщения.",
+          briefService: "Что нужно?",
+          briefSite: "Сайт или лендинг",
+          briefBot: "Telegram-бот",
+          briefDesign: "Дизайн",
+          briefSupport: "Ежемесячная поддержка",
+          briefOther: "Другая задача",
+          briefDetails: "Детали (необязательно)",
+          briefPlaceholder: "Например, сайт для студии с формой записи",
+          briefSubmit: "Открыть Telegram ↗",
+          directContact: "Написать напрямую @sn0wroot",
           brandSubtitle: "ЛИЧНОЕ ПОРТФОЛИО",
           selectedWorks: "ИЗБРАННЫЕ ПРОЕКТЫ",
           projectTypeLabel: "ТИП ПРОЕКТА",
@@ -495,7 +541,7 @@
           designSocial: "Посты и сторис",
           designProducts: "Карточки товаров",
           designCta: "Заказать дизайн",
-          popularChoice: "ЧАСТО ВЫБИРАЮТ",
+          popularChoice: "ДЛЯ БИЗНЕСА",
           digitalCategory: "02 / WEB",
           digitalTitle: "Цифровые решения",
           digitalSummary: "Инструменты для клиентов и заявок.",
@@ -535,6 +581,25 @@
           openRepositoryLabel: "Открыть репозиторий",
         },
         en: {
+          introKicker: "FOR BUSINESSES",
+          introTitle: "Websites and bots for your business",
+          introCopy: "Present your services, collect inquiries and automate bookings.",
+          discussProject: "Discuss a project",
+          viewServices: "Services & pricing ↓",
+          closeLabel: "Close",
+          briefKicker: "NEW PROJECT",
+          briefTitle: "Tell me about your project",
+          briefIntro: "Choose a service and add details if you like. Telegram will open with a message draft.",
+          briefService: "What do you need?",
+          briefSite: "Website or landing page",
+          briefBot: "Telegram bot",
+          briefDesign: "Design",
+          briefSupport: "Monthly support",
+          briefOther: "Something else",
+          briefDetails: "Details (optional)",
+          briefPlaceholder: "For example, a studio website with a booking form",
+          briefSubmit: "Open Telegram ↗",
+          directContact: "Message @sn0wroot directly",
           brandSubtitle: "PERSONAL PORTFOLIO",
           selectedWorks: "SELECTED WORKS",
           projectTypeLabel: "PROJECT TYPE",
@@ -569,7 +634,7 @@
           designSocial: "Posts and stories",
           designProducts: "Product cards",
           designCta: "Order design",
-          popularChoice: "POPULAR CHOICE",
+          popularChoice: "FOR BUSINESS",
           digitalCategory: "02 / WEB",
           digitalTitle: "Digital solutions",
           digitalSummary: "Tools to connect with clients and collect requests.",
@@ -862,12 +927,17 @@
         $("#desc").textContent = copy.desc;
         $("#live").href = project.live;
         $("#repo").href = project.repo;
+        const isCase = !["services", "process"].includes(project.id);
+        $("#live").hidden = !isCase;
+        $("#repo").hidden = !isCase;
         $("#live").setAttribute("aria-label", `${text.openProjectLabel}: ${copy.name}`);
         $("#repo").setAttribute(
           "aria-label",
           `${text.openRepositoryLabel}: ${copy.name}`,
         );
-        document.title = `${copy.name} — ${text.portfolioTitle}`;
+        document.title = language === "ru"
+          ? "SN0WROOT — сайты и автоматизация для бизнеса"
+          : "SN0WROOT — websites and automation for business";
         document.querySelector('meta[name="description"]').content =
           text.metaDescription;
         document.querySelector('meta[property="og:title"]').content =
@@ -883,6 +953,9 @@
             "aria-label",
             text[element.dataset.i18nAria],
           );
+        });
+        document.querySelectorAll("[data-i18n-placeholder]").forEach((element) => {
+          element.placeholder = text[element.dataset.i18nPlaceholder];
         });
         document.querySelectorAll("[data-alt-ru]").forEach((image) => {
           image.alt = image.dataset[language === "ru" ? "altRu" : "altEn"];
@@ -971,7 +1044,40 @@
         button.onclick = () => setLanguage(button.dataset.language);
       });
       setLanguage(language);
+      const briefDialog = $("#brief-dialog");
+      document.querySelectorAll("[data-brief]").forEach((button) => {
+        button.addEventListener("click", () => briefDialog.showModal());
+      });
+      document.querySelectorAll("[data-brief-service]").forEach((link) => {
+        link.addEventListener("click", (event) => {
+          if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+          event.preventDefault();
+          $("#brief-service").value = link.dataset.briefService;
+          briefDialog.showModal();
+        });
+      });
+      $("#close-brief").addEventListener("click", () => briefDialog.close());
+      briefDialog.addEventListener("click", (event) => {
+        if (event.target === briefDialog) briefDialog.close();
+      });
+      $("#brief-form").addEventListener("submit", (event) => {
+        event.preventDefault();
+        const service = $("#brief-service").selectedOptions[0].textContent;
+        const details = $("#brief-details").value.trim();
+        const greeting = language === "ru" ? "Здравствуйте! Хочу обсудить проект." : "Hello! I'd like to discuss a project.";
+        const message = [greeting, service, details].filter(Boolean).join("\n");
+        const url = new URL("https://t.me/sn0wroot");
+        url.searchParams.set("text", message);
+        window.open(url.href, "_blank", "noopener,noreferrer");
+      });
+      $("#show-services").addEventListener("click", () => {
+        go(projects.findIndex((project) => project.id === "services"));
+        if (matchMedia("(max-width:820px),(max-aspect-ratio:1/1)").matches) {
+          $(".hero").scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      });
       window.addEventListener("keydown", (e) => {
+        if (briefDialog.open || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
         if (["ArrowRight", "ArrowDown"].includes(e.key)) {
           e.preventDefault();
           step(1);
@@ -984,7 +1090,7 @@
       window.addEventListener(
         "wheel",
         (e) => {
-          if (matchMedia("(max-width:820px),(max-aspect-ratio:1/1)").matches)
+          if (briefDialog.open || matchMedia("(max-width:820px),(max-aspect-ratio:1/1)").matches)
             return;
           e.preventDefault();
           const now = Date.now();
@@ -1003,6 +1109,7 @@
       $("#stage").addEventListener(
         "touchend",
         (e) => {
+          if (briefDialog.open) return;
           const dx = e.changedTouches[0].screenX - touchX;
           if (Math.abs(dx) > 45) step(dx < 0 ? 1 : -1);
         },

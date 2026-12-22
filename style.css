@@ -1179,3 +1179,136 @@ a {
     box-shadow: 0 16px 36px #0003;
   }
 }
+
+/* Client introduction and project inquiry */
+.client-intro {
+  position: absolute;
+  left: 4%;
+  top: 19%;
+  width: clamp(190px, 22vw, 310px);
+  z-index: 7;
+}
+.intro-kicker {
+  margin: 0 0 10px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .17em;
+  color: var(--sub);
+}
+.client-intro h1 {
+  margin: 0;
+  font-size: clamp(27px, 3.05vw, 48px);
+  line-height: 1.02;
+  letter-spacing: -.055em;
+  text-wrap: balance;
+}
+.intro-copy {
+  margin: 14px 0 18px;
+  font-size: clamp(14px, 1.15vw, 17px);
+  line-height: 1.45;
+}
+.intro-actions {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 10px;
+}
+.primary-cta {
+  border: 0;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 750;
+  padding: 13px 19px;
+  cursor: pointer;
+}
+.services-link, .direct-contact {
+  background: none;
+  border: 0;
+  padding: 3px 0;
+  color: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  cursor: pointer;
+}
+.action-contact {
+  background: var(--accent);
+  color: #fff;
+  border-color: transparent;
+  cursor: pointer;
+}
+.action-contact .key {
+  background: #fff;
+  color: var(--accent);
+}
+.primary-cta:hover, .action-contact:hover { filter: brightness(1.12); }
+.primary-cta:focus-visible, .services-link:focus-visible, .brief-dialog :focus-visible {
+  outline: 3px solid #b36a35;
+  outline-offset: 3px;
+}
+.brief-dialog {
+  width: min(460px, calc(100% - 32px));
+  max-height: calc(100% - 32px);
+  padding: 28px;
+  border: 1px solid #d9c6b8;
+  border-radius: 22px;
+  color: #2c1711;
+  background: #fffaf5;
+  box-shadow: 0 20px 80px #0004;
+}
+.brief-dialog::backdrop { background: #25181088; }
+.brief-dialog form { display: grid; gap: 10px; }
+.brief-dialog h2 {
+  margin: 0;
+  font-size: 30px;
+  line-height: 1.1;
+  letter-spacing: -.045em;
+}
+.brief-dialog p { margin: 0; line-height: 1.45; }
+.brief-dialog label { font-size: 14px; font-weight: 700; margin-top: 5px; }
+.brief-dialog select, .brief-dialog textarea {
+  width: 100%;
+  border: 1px solid #baa99d;
+  border-radius: 9px;
+  padding: 10px;
+  background: #fff;
+  color: #2c1711;
+  font: inherit;
+}
+.brief-dialog textarea { resize: vertical; }
+.dialog-close {
+  position: absolute;
+  right: 18px;
+  top: 14px;
+  border: 0;
+  background: transparent;
+  font-size: 28px;
+  cursor: pointer;
+}
+.direct-contact { justify-self: center; }
+@media (min-width: 821px) and (min-aspect-ratio: 1/1) {
+  .client-intro { top: 17%; }
+}
+@media (max-width: 820px), (max-aspect-ratio: 1/1) {
+  .client-intro {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    order: 1;
+    padding: 10px 0 6px;
+  }
+  .client-intro h1 { font-size: clamp(30px, 7vw, 48px); text-wrap: initial; }
+  .intro-actions { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 14px; }
+  .info { order: 3; }
+}
+.action[hidden] { display: none; }
+@media (min-width: 821px) and (min-aspect-ratio: 1/1) {
+  .stage[data-slide="services"] .client-intro,
+  .stage[data-slide="process"] .client-intro { display: none; }
+}
+.primary-cta, .action-contact { background: #542719; color: #fff; }
+.action-contact .key { color: #542719; }
+.brief-dialog .intro-kicker { color: #704638; }
