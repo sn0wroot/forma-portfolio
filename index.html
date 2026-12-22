@@ -15,7 +15,7 @@
     />
     <meta property="og:type" content="website" />
     <title>SN0WROOT — сайты и автоматизация для бизнеса</title>
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="style-v3.css" />
   </head>
   <body>
     <main class="stage" id="stage">
@@ -1072,7 +1072,7 @@
       });
       $("#show-services").addEventListener("click", () => {
         go(projects.findIndex((project) => project.id === "services"));
-        if (matchMedia("(max-width:820px),(max-aspect-ratio:1/1)").matches) {
+        if (matchMedia("(max-width:1000px),(max-aspect-ratio:1/1)").matches) {
           $(".hero").scrollIntoView({ behavior: "smooth", block: "start" });
         }
       });
@@ -1090,7 +1090,7 @@
       window.addEventListener(
         "wheel",
         (e) => {
-          if (briefDialog.open || matchMedia("(max-width:820px),(max-aspect-ratio:1/1)").matches)
+          if (briefDialog.open || matchMedia("(max-width:1000px),(max-aspect-ratio:1/1)").matches)
             return;
           e.preventDefault();
           const now = Date.now();
