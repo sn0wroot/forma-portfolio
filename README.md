@@ -21,3 +21,7 @@ python3 -m http.server 8000
 ## GitHub Pages
 
 В настройках репозитория откройте **Settings → Pages**, выберите **Deploy from a branch**, ветку `main` и папку `/ (root)`. Адрес сайта — https://sn0wroot.github.io/forma-portfolio/.
+
+## Навигация
+
+Главный экран ведёт в разделы «О нас», «Услуги», «Готовые проекты» и «Связаться». Разделы доступны по адресам с фрагментами `#about`, `#services`, `#projects` и `#contact`. Описание этапов работы открывается из раздела услуг.

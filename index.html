@@ -16,24 +16,58 @@
     <meta property="og:type" content="website" />
     <title>SN0WROOT — сайты и автоматизация для бизнеса</title>
     <link rel="stylesheet" href="style-v4.css" />
+    <link rel="stylesheet" href="site-navigation.css" />
   </head>
   <body>
-    <main class="stage" id="stage">
-      <header class="top">
-        <div class="mark">S</div>
-        <div class="brand">
-          SN0WROOT<small data-i18n="brandSubtitle">ЛИЧНОЕ ПОРТФОЛИО</small>
+    <section class="landing" id="landing" aria-labelledby="landing-title">
+      <header class="page-header">
+        <a class="page-brand" href="#home"><span class="mark">S</span><span class="brand">SN0WROOT<small data-i18n="brandSubtitle">ЛИЧНОЕ ПОРТФОЛИО</small></span></a>
+        <div class="language-switch" role="group" aria-label="Язык сайта" data-i18n-aria="languageLabel">
+          <button class="language-option" type="button" data-language="ru" aria-label="Русский">RU</button>
+          <button class="language-option" type="button" data-language="en" aria-label="English">EN</button>
         </div>
       </header>
-      <section class="client-intro" aria-labelledby="intro-title">
-        <p class="intro-kicker" data-i18n="introKicker">ДЛЯ БИЗНЕСА</p>
-        <h1 id="intro-title" data-i18n="introTitle">Сайты и боты для вашего бизнеса</h1>
-        <p class="intro-copy" data-i18n="introCopy">Помогаю представить услуги, принимать заявки и автоматизировать запись.</p>
-        <div class="intro-actions">
-          <button class="primary-cta" type="button" data-brief data-i18n="discussProject">Обсудить проект</button>
-          <button class="services-link" type="button" id="show-services" data-i18n="viewServices">Услуги и цены ↓</button>
-        </div>
-      </section>
+      <div class="landing-center">
+        <p class="page-kicker" data-i18n="homeKicker">ПОРТФОЛИО · SN0WROOT</p>
+        <h1 id="landing-title" data-i18n="homeTitle">Цифровые решения для бизнеса</h1>
+        <p class="landing-lead" data-i18n="homeLead">Сайты, автоматизация и дизайн. Выберите раздел, чтобы узнать больше.</p>
+        <nav class="section-grid" aria-label="Разделы сайта" data-i18n-aria="sectionsLabel">
+          <a class="section-card" href="#about">
+            <span class="card-top"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20v-2a7 7 0 0 1 14 0v2"/></svg></span><span class="card-number">01</span></span>
+            <span class="card-title" data-i18n="aboutLabel">О нас</span>
+            <span class="card-description" data-i18n="aboutSummary">Кто я и чем занимаюсь</span>
+            <span class="card-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="section-card" href="#services">
+            <span class="card-top"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 9h18m-14-2h1"/></svg></span><span class="card-number">02</span></span>
+            <span class="card-title" data-i18n="servicesLabel">Услуги</span>
+            <span class="card-description" data-i18n="servicesSummary">Что могу сделать и сколько стоит</span>
+            <span class="card-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="section-card" href="#projects">
+            <span class="card-top"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 8a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span><span class="card-number">03</span></span>
+            <span class="card-title" data-i18n="projectsLabel">Готовые проекты</span>
+            <span class="card-description" data-i18n="projectsSummary">Примеры сайтов и приложений</span>
+            <span class="card-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="section-card" href="#contact">
+            <span class="card-top"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 8 8 6 8-6"/></svg></span><span class="card-number">04</span></span>
+            <span class="card-title" data-i18n="contactSectionLabel">Связаться</span>
+            <span class="card-description" data-i18n="contactSummary">Обсудить вашу задачу</span>
+            <span class="card-arrow" aria-hidden="true">↗</span>
+          </a>
+        </nav>
+      </div>
+    </section>
+    <main class="stage" id="stage" hidden>
+      <header class="top">
+        <div class="mark">S</div>
+        <div class="brand">SN0WROOT<small data-i18n="brandSubtitle">ЛИЧНОЕ ПОРТФОЛИО</small></div>
+      </header>
+      <nav class="stage-nav" aria-label="Навигация" data-i18n-aria="navigationLabel">
+        <a href="#home" data-i18n="homeBack">← Главная</a>
+        <a href="#process" id="process-nav" hidden data-i18n="processLabel">Как работаем</a>
+      </nav>
       <div class="topright">
         <div
           class="language-switch"
@@ -69,6 +103,11 @@
           </div>
         </div>
       </div>
+      <section class="project-heading">
+        <p class="page-kicker" data-i18n="homeKicker">ПОРТФОЛИО · SN0WROOT</p>
+        <h1 data-i18n="projectsLabel">Готовые проекты</h1>
+        <p data-i18n="projectsSummary">Примеры сайтов и приложений</p>
+      </section>
       <div class="giant" id="giant">DZEN</div>
       <section class="info">
         <div class="category" id="category">ВЕБ-ДИЗАЙН · РАЗРАБОТКА</div>
@@ -487,6 +526,38 @@
         >
       </div>
     </main>
+    <section class="detail-page" id="detail-page" hidden>
+      <header class="page-header">
+        <a class="page-brand" href="#home"><span class="mark">S</span><span class="brand">SN0WROOT<small data-i18n="brandSubtitle">ЛИЧНОЕ ПОРТФОЛИО</small></span></a>
+        <div class="language-switch" role="group" aria-label="Язык сайта" data-i18n-aria="languageLabel">
+          <button class="language-option" type="button" data-language="ru" aria-label="Русский">RU</button>
+          <button class="language-option" type="button" data-language="en" aria-label="English">EN</button>
+        </div>
+      </header>
+      <div class="detail-content">
+        <a class="back-link" href="#home" data-i18n="homeBack">← Главная</a>
+        <article data-panel="about" hidden>
+          <p class="page-kicker" data-i18n="aboutLabel">О нас</p>
+          <h1 data-i18n="aboutTitle">Знакомство с SN0WROOT</h1>
+          <p class="detail-lead" data-i18n="aboutIntro">Я разрабатываю сайты и цифровые инструменты для бизнеса, помогаю автоматизировать запись и оформляю материалы для онлайн-площадок.</p>
+          <div class="detail-grid">
+            <div><h2 data-i18n="aboutWebTitle">Веб-разработка</h2><p data-i18n="aboutWebText">Сайты услуг, лендинги и веб-приложения с понятным интерфейсом.</p></div>
+            <div><h2 data-i18n="aboutAutoTitle">Автоматизация</h2><p data-i18n="aboutAutoText">Telegram-боты и инструменты для обработки заявок.</p></div>
+            <div><h2 data-i18n="aboutDesignTitle">Дизайн</h2><p data-i18n="aboutDesignText">Визуальные материалы для сайтов и социальных сетей.</p></div>
+          </div>
+          <a class="page-button" href="#projects" data-i18n="projectsLabel">Готовые проекты</a>
+        </article>
+        <article data-panel="contact" hidden>
+          <p class="page-kicker" data-i18n="contactSectionLabel">Связаться</p>
+          <h1 data-i18n="contactTitle">Обсудим ваш проект</h1>
+          <p class="detail-lead" data-i18n="contactIntro">Расскажите, что нужно сделать. Можно подготовить сообщение с деталями задачи или написать напрямую в Telegram.</p>
+          <div class="detail-actions">
+            <button class="page-button" type="button" data-brief data-i18n="discussProject">Обсудить проект</button>
+            <a class="page-button secondary" href="https://t.me/sn0wroot" target="_blank" rel="noopener" data-i18n="directContact">Написать напрямую @sn0wroot</a>
+          </div>
+        </article>
+      </div>
+    </section>
     <dialog class="brief-dialog" id="brief-dialog" aria-labelledby="brief-title">
       <form id="brief-form">
         <button class="dialog-close" type="button" id="close-brief" aria-label="Закрыть" data-i18n-aria="closeLabel">×</button>
@@ -510,6 +581,31 @@
     <script>
       const translations = {
         ru: {
+          homeKicker: "ПОРТФОЛИО · SN0WROOT",
+          homeTitle: "Цифровые решения для бизнеса",
+          homeLead: "Сайты, автоматизация и дизайн. Выберите раздел, чтобы узнать больше.",
+          sectionsLabel: "Разделы сайта",
+          navigationLabel: "Навигация",
+          homeBack: "← Главная",
+          aboutLabel: "О нас",
+          aboutSummary: "Кто я и чем занимаюсь",
+          servicesLabel: "Услуги",
+          servicesSummary: "Что могу сделать и сколько стоит",
+          projectsLabel: "Готовые проекты",
+          projectsSummary: "Примеры сайтов и приложений",
+          contactSectionLabel: "Связаться",
+          contactSummary: "Обсудить вашу задачу",
+          processLabel: "Как работаем",
+          aboutTitle: "Знакомство с SN0WROOT",
+          aboutIntro: "Я разрабатываю сайты и цифровые инструменты для бизнеса, помогаю автоматизировать запись и оформляю материалы для онлайн-площадок.",
+          aboutWebTitle: "Веб-разработка",
+          aboutWebText: "Сайты услуг, лендинги и веб-приложения с понятным интерфейсом.",
+          aboutAutoTitle: "Автоматизация",
+          aboutAutoText: "Telegram-боты и инструменты для обработки заявок.",
+          aboutDesignTitle: "Дизайн",
+          aboutDesignText: "Визуальные материалы для сайтов и социальных сетей.",
+          contactTitle: "Обсудим ваш проект",
+          contactIntro: "Расскажите, что нужно сделать. Можно подготовить сообщение с деталями задачи или написать напрямую в Telegram.",
           introKicker: "ДЛЯ БИЗНЕСА",
           introTitle: "Сайты и боты для вашего бизнеса",
           introCopy: "Помогаю представить услуги, принимать заявки и автоматизировать запись.",
@@ -604,6 +700,31 @@
           openRepositoryLabel: "Открыть репозиторий",
         },
         en: {
+          homeKicker: "PORTFOLIO · SN0WROOT",
+          homeTitle: "Digital solutions for business",
+          homeLead: "Websites, automation and design. Choose a section to learn more.",
+          sectionsLabel: "Site sections",
+          navigationLabel: "Navigation",
+          homeBack: "← Home",
+          aboutLabel: "About",
+          aboutSummary: "Who I am and what I do",
+          servicesLabel: "Services",
+          servicesSummary: "What I can do and pricing",
+          projectsLabel: "Projects",
+          projectsSummary: "Examples of websites and apps",
+          contactSectionLabel: "Contact",
+          contactSummary: "Discuss your project",
+          processLabel: "How it works",
+          aboutTitle: "Meet SN0WROOT",
+          aboutIntro: "I build websites and digital tools for businesses, automate bookings and design materials for online platforms.",
+          aboutWebTitle: "Web development",
+          aboutWebText: "Service websites, landing pages and web apps with clear interfaces.",
+          aboutAutoTitle: "Automation",
+          aboutAutoText: "Telegram bots and tools for handling inquiries.",
+          aboutDesignTitle: "Design",
+          aboutDesignText: "Visual materials for websites and social media.",
+          contactTitle: "Let's discuss your project",
+          contactIntro: "Tell me what you need. Prepare a message with your project details or write directly on Telegram.",
           introKicker: "FOR BUSINESSES",
           introTitle: "Websites and bots for your business",
           introCopy: "Present your services, collect inquiries and automate bookings.",
@@ -1046,11 +1167,15 @@
           button.setAttribute("aria-pressed", String(isActive));
         });
         renderProjectCopy(current);
+        if (document.body.dataset.view) {
+          $("#process-nav").textContent = translations[language][document.body.dataset.view === "process" ? "servicesLabel" : "processLabel"];
+        }
       }
 
       function go(n, source = "user") {
         n = Math.max(0, Math.min(projects.length - 1, n));
-        if (n === current || busy) return;
+        if (busy) { queued = n; return; }
+        if (n === current) return;
         current = n;
         const p = projects[n];
         busy = true;
@@ -1088,10 +1213,10 @@
       }
       function step(d) {
         if (busy) {
-          queued = Math.max(0, Math.min(projects.length - 1, current + d));
+          queued = Math.max(0, Math.min(4, current + d));
           return;
         }
-        go(current + d);
+        go(Math.max(0, Math.min(4, current + d)));
       }
       $("#prev").onclick = () => step(-1);
       $("#next").onclick = () => step(1);
@@ -1128,14 +1253,29 @@
         url.searchParams.set("text", message);
         window.open(url.href, "_blank", "noopener,noreferrer");
       });
-      $("#show-services").addEventListener("click", () => {
-        go(projects.findIndex((project) => project.id === "services"));
-        if (matchMedia("(max-width:1000px),(max-aspect-ratio:1/1)").matches) {
-          $(".hero").scrollIntoView({ behavior: "smooth", block: "start" });
-        }
-      });
+      function showView() {
+        const requested = location.hash.slice(1) || "home";
+        const view = ["home", "about", "services", "projects", "contact", "process"].includes(requested) ? requested : "home";
+        document.body.dataset.view = view;
+        $("#landing").hidden = view !== "home";
+        $("#detail-page").hidden = !["about", "contact"].includes(view);
+        $("#stage").hidden = !["projects", "services", "process"].includes(view);
+        document.querySelectorAll("[data-panel]").forEach((panel) => {
+          panel.hidden = panel.dataset.panel !== view;
+        });
+        $("#process-nav").hidden = !["services", "process"].includes(view);
+        $("#process-nav").href = view === "process" ? "#services" : "#process";
+        $("#process-nav").textContent = translations[language][view === "process" ? "servicesLabel" : "processLabel"];
+        $("#process-nav").removeAttribute("data-i18n");
+        if (view === "projects" && current > 4) go(0);
+        if (view === "services") go(projects.findIndex((project) => project.id === "services"));
+        if (view === "process") go(projects.findIndex((project) => project.id === "process"));
+        window.scrollTo(0, 0);
+      }
+      window.addEventListener("hashchange", showView);
+      showView();
       window.addEventListener("keydown", (e) => {
-        if (briefDialog.open || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
+        if (document.body.dataset.view !== "projects" || briefDialog.open || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
         if (["ArrowRight", "ArrowDown"].includes(e.key)) {
           e.preventDefault();
           step(1);
@@ -1148,7 +1288,7 @@
       window.addEventListener(
         "wheel",
         (e) => {
-          if (briefDialog.open || matchMedia("(max-width:1000px),(max-aspect-ratio:1/1)").matches)
+          if (document.body.dataset.view !== "projects" || briefDialog.open || matchMedia("(max-width:1000px),(max-aspect-ratio:1/1)").matches)
             return;
           e.preventDefault();
           const now = Date.now();
@@ -1167,7 +1307,7 @@
       $("#stage").addEventListener(
         "touchend",
         (e) => {
-          if (briefDialog.open) return;
+          if (document.body.dataset.view !== "projects" || briefDialog.open) return;
           const dx = e.changedTouches[0].screenX - touchX;
           if (Math.abs(dx) > 45) step(dx < 0 ? 1 : -1);
         },
