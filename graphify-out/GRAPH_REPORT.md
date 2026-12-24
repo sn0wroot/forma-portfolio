@@ -11,14 +11,14 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `4b404d0c`
+- Built from commit: `c3371522`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - SN0WROOT — Portfolio
 - script.js
-- section-motion.js
+- section-motion-v2.js
 
 ## God Nodes (most connected - your core abstractions)
 1. `background()` - 3 edges
@@ -40,7 +40,7 @@
 Cohesion: 0.33
 Nodes (5): GitHub Pages, SN0WROOT — Portfolio, Локальный запуск, Навигация, Настройка
 
-### Community 2 - "section-motion.js"
+### Community 2 - "section-motion-v2.js"
 Cohesion: 0.80
 Nodes (4): background(), play(), project(), reveal()
 

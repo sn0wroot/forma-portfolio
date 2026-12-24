@@ -8,7 +8,7 @@
   const palettes = {
     home: ["#d98c68", "#f6d7c2", "#a9573e", "#fff0e4"],
     about: ["#dfa17b", "#f9e2c9", "#b7775c", "#fff3df"],
-    services: ["#261d1a", "#3a2924", "#1d1310", "#e5a181"],
+    services: ["#d98c68", "#f6d7c2", "#a9573e", "#fff0e4"],
     contact: ["#9d8ac8", "#e8dafa", "#79619e", "#fff3ff"],
     process: ["#f3e7d8", "#f8efe3", "#d9b8a0", "#fffaf3"],
   };
