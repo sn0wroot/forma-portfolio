@@ -1,0 +1,32 @@
+.motion-background {
+  display: none;
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: -1;
+}
+body.motion-ready { isolation: isolate; background: transparent; }
+.motion-ready .motion-background { display: block; }
+.motion-ready .stage,
+.motion-ready .landing,
+.motion-ready .detail-page { background: transparent; }
+.motion-background > span {
+  position: absolute;
+  inset: 0;
+}
+.motion-background .motion-base,
+.motion-background .motion-next {
+  background:
+    radial-gradient(ellipse at 50% 52%, #fff0e4aa, transparent 65%),
+    linear-gradient(165deg, #d98c68, #f6d7c2 56%, #a9573e);
+}
+.motion-next { opacity: 0; }
+.motion-glow {
+  inset: -22% !important;
+  background: radial-gradient(ellipse at 50% 50%, #ffffff30, transparent 45%);
+  opacity: .65;
+}
+@media (prefers-reduced-motion: reduce) {
+  .motion-glow { display: none; }
+}
