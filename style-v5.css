@@ -1335,7 +1335,7 @@ a {
   .actions { flex-wrap: wrap; gap: 8px; justify-content: flex-start; }
   .intro-actions { gap: 10px; }
 }
-/* Keep the seven project selectors within the available width. */
+/* Keep the project selectors within the available width. */
 @media (min-width: 1001px) and (max-width: 1150px) {
   .selector { gap: 12px; }
   .rail { gap: 8px; }
@@ -1352,3 +1352,5 @@ a {
     font-size: clamp(64px, 10vw, 150px);
   }
 }
+
+@media (max-width: 360px) { body[data-view="projects"] .thumb { width: 23px; height: 23px; } }

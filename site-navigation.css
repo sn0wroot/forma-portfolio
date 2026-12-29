@@ -251,5 +251,5 @@ a:focus-visible, button:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   .section-card { transition: none; }
 }
-body[data-view="projects"] .thumb[data-index="5"],
-body[data-view="projects"] .thumb[data-index="6"] { display: none; }
+body[data-view="projects"] .thumb[data-index="8"],
+body[data-view="projects"] .thumb[data-index="9"] { display: none; }
