@@ -195,22 +195,19 @@
         </a>
         <a
           class="mock project"
-          data-id="booking"
-          href="https://github.com/sn0wroot/booking_bot"
+          data-id="labdesk"
+          href="https://labdesk-miniapp-7c4e.legendakaide.workers.dev/"
           target="_blank"
           rel="noopener"
-          aria-label="Открыть проект Booking Bot"
+          aria-label="Открыть LabDesk"
         >
           <div class="browser">
             <div class="browserbar"><i></i><i></i><i></i></div>
             <div class="screen">
-              <img
-                class="site-preview"
-                src="assets/previews/booking-bot.png"
-                alt="Скриншот главной страницы репозитория Booking Bot"
-                data-alt-ru="Скриншот главной страницы репозитория Booking Bot"
-                data-alt-en="Screenshot of the Booking Bot repository homepage"
-              />
+              <img class="site-preview" src="assets/previews/labdesk.svg"
+                alt="Иллюстрация интерфейса кабинета LabDesk"
+                data-alt-ru="Иллюстрация интерфейса кабинета LabDesk"
+                data-alt-en="Illustration of the LabDesk dashboard" />
             </div>
           </div>
         </a>
@@ -237,19 +234,22 @@
         </a>
         <a
           class="mock project"
-          data-id="labdesk"
-          href="https://labdesk-miniapp-7c4e.legendakaide.workers.dev/"
+          data-id="booking"
+          href="https://github.com/sn0wroot/booking_bot"
           target="_blank"
           rel="noopener"
-          aria-label="Открыть LabDesk"
+          aria-label="Открыть проект Booking Bot"
         >
           <div class="browser">
             <div class="browserbar"><i></i><i></i><i></i></div>
             <div class="screen">
-              <img class="site-preview" src="assets/previews/labdesk.svg"
-                alt="Иллюстрация интерфейса кабинета LabDesk"
-                data-alt-ru="Иллюстрация интерфейса кабинета LabDesk"
-                data-alt-en="Illustration of the LabDesk dashboard" />
+              <img
+                class="site-preview"
+                src="assets/previews/booking-bot.png"
+                alt="Скриншот главной страницы репозитория Booking Bot"
+                data-alt-ru="Скриншот главной страницы репозитория Booking Bot"
+                data-alt-en="Screenshot of the Booking Bot repository homepage"
+              />
             </div>
           </div>
         </a>
@@ -479,9 +479,9 @@
           <button class="thumb" data-index="2" aria-label="Contour House"><span>03</span></button>
           <button class="thumb" data-index="3" aria-label="Fieldnote Roasters"><span>04</span></button>
           <button class="thumb" data-index="4" aria-label="Signalpane"><span>05</span></button>
-          <button class="thumb" data-index="5" aria-label="Booking Bot"><span>06</span></button>
+          <button class="thumb" data-index="5" aria-label="LabDesk"><span>06</span></button>
           <button class="thumb" data-index="6" aria-label="Schedule"><span>07</span></button>
-          <button class="thumb" data-index="7" aria-label="LabDesk"><span>08</span></button>
+          <button class="thumb" data-index="7" aria-label="Booking Bot"><span>08</span></button>
           <button class="thumb" data-index="8" aria-label="Услуги и цены"><span>09</span></button>
           <button class="thumb" data-index="9" aria-label="Как мы работаем"><span>10</span></button>
         </div>
@@ -1002,40 +1002,35 @@
           ]
         },
         {
-          id: "booking",
-          live: "https://github.com/sn0wroot/booking_bot",
-          repo: "https://github.com/sn0wroot/booking_bot",
+          id: "labdesk",
+          live: "https://labdesk-miniapp-7c4e.legendakaide.workers.dev/",
+          repo: "https://github.com/sn0wroot/labdesk-cloudflare",
+          private: true,
           copy: {
             ru: {
-              name: "BOOKING BOT",
-              category: "АВТОМАТИЗАЦИЯ · TELEGRAM",
-              type: "Бот для записи",
-              stack: "PYTHON · AIOGRAM",
-              status: "В разработке",
-              descTitle: "06 / TELEGRAM-АВТОМАТИЗАЦИЯ",
-              desc: "Ассистент для записи, управления расписанием, подтверждений и напоминаний.",
-              thumbLabel: "Открыть проект Booking Bot",
+              name: "LABDESK",
+              category: "WEB APP · CLOUD",
+              type: "Кабинет заказов",
+              stack: "CLOUDFLARE WORKERS",
+              status: "Приватный репозиторий",
+              descTitle: "06 / ВЕБ-ПРИЛОЖЕНИЕ",
+              desc: "Кабинет заказов с выбором тарифа, загрузкой файлов и просмотром статуса заказов.",
+              thumbLabel: "Открыть проект LabDesk",
             },
             en: {
-              name: "BOOKING BOT",
-              category: "AUTOMATION · TELEGRAM",
-              type: "Booking automation",
-              stack: "PYTHON · AIOGRAM",
-              status: "In development",
-              descTitle: "06 / TELEGRAM AUTOMATION",
-              desc: "A booking assistant for appointments, schedule management, confirmations and reminders.",
-              thumbLabel: "Open Booking Bot project",
+              name: "LABDESK",
+              category: "WEB APP · CLOUD",
+              type: "Order workspace",
+              stack: "CLOUDFLARE WORKERS",
+              status: "Private repository",
+              descTitle: "06 / WEB APPLICATION",
+              desc: "An order workspace with plan selection, file attachments and an order dashboard.",
+              thumbLabel: "Open LabDesk project",
             },
           },
           theme: [
-            "#344c70",
-            "#a9c3e8",
-            "#1a2942",
-            "#e7f0ff",
-            "#17243a",
-            "#aebed6",
-            "#1a2942",
-            "#9bc7ff",
+            "#a59ae1", "#e1ddfa", "#7566bb", "#f8f5ff",
+            "#241d42", "#514477", "#3e3174", "#b9aaf8",
           ],
         },
         {
@@ -1076,35 +1071,40 @@
           ],
         },
         {
-          id: "labdesk",
-          live: "https://labdesk-miniapp-7c4e.legendakaide.workers.dev/",
-          repo: "https://github.com/sn0wroot/labdesk-cloudflare",
-          private: true,
+          id: "booking",
+          live: "https://github.com/sn0wroot/booking_bot",
+          repo: "https://github.com/sn0wroot/booking_bot",
           copy: {
             ru: {
-              name: "LABDESK",
-              category: "WEB APP · CLOUD",
-              type: "Кабинет заказов",
-              stack: "CLOUDFLARE WORKERS",
-              status: "Приватный репозиторий",
-              descTitle: "08 / ВЕБ-ПРИЛОЖЕНИЕ",
-              desc: "Кабинет заказов с выбором тарифа, загрузкой файлов и просмотром статуса заказов.",
-              thumbLabel: "Открыть проект LabDesk",
+              name: "BOOKING BOT",
+              category: "АВТОМАТИЗАЦИЯ · TELEGRAM",
+              type: "Бот для записи",
+              stack: "PYTHON · AIOGRAM",
+              status: "В разработке",
+              descTitle: "08 / TELEGRAM-АВТОМАТИЗАЦИЯ",
+              desc: "Ассистент для записи, управления расписанием, подтверждений и напоминаний.",
+              thumbLabel: "Открыть проект Booking Bot",
             },
             en: {
-              name: "LABDESK",
-              category: "WEB APP · CLOUD",
-              type: "Order workspace",
-              stack: "CLOUDFLARE WORKERS",
-              status: "Private repository",
-              descTitle: "08 / WEB APPLICATION",
-              desc: "An order workspace with plan selection, file attachments and an order dashboard.",
-              thumbLabel: "Open LabDesk project",
+              name: "BOOKING BOT",
+              category: "AUTOMATION · TELEGRAM",
+              type: "Booking automation",
+              stack: "PYTHON · AIOGRAM",
+              status: "In development",
+              descTitle: "08 / TELEGRAM AUTOMATION",
+              desc: "A booking assistant for appointments, schedule management, confirmations and reminders.",
+              thumbLabel: "Open Booking Bot project",
             },
           },
           theme: [
-            "#a59ae1", "#e1ddfa", "#7566bb", "#f8f5ff",
-            "#241d42", "#514477", "#3e3174", "#b9aaf8",
+            "#344c70",
+            "#a9c3e8",
+            "#1a2942",
+            "#e7f0ff",
+            "#17243a",
+            "#aebed6",
+            "#1a2942",
+            "#9bc7ff",
           ],
         },
         {
